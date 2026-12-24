@@ -14,7 +14,7 @@
 <body>
 <header class="site-header"><div class="wrap bar">
   <a class="mark" href="#top">Canadian Data Centre Tracker</a>
-  <nav aria-label="Main"><a href="#projects">Projects</a><a href="#schedule">Schedule</a><a href="#method">Method</a></nav>
+  <nav aria-label="Main"><a href="#power">Power</a><a href="#projects">Projects</a><a href="#schedule">Schedule</a><a href="#method">Method</a></nav>
 </div></header>
 <main id="top" class="wrap">
   <header class="intro">
@@ -25,10 +25,33 @@
   <section aria-labelledby="h-stage">
     <h2 id="h-stage">Planned power by stage</h2>
     <div id="stages"></div>
+    <p class="quiet" id="mw-note"></p>
   </section>
   <section aria-labelledby="h-found">
     <h2 id="h-found">What stands out</h2>
     <ol id="findings"></ol>
+  </section>
+  <section id="power" aria-labelledby="h-power">
+    <h2 id="h-power">What a megawatt means</h2>
+    <div class="chips" id="sizes" role="group" aria-label="Data centre size"></div>
+    <div id="facts" aria-live="polite"></div>
+    <h3>Yearly power bill by city</h3>
+    <p class="quiet">Bars use standard rates. Rates proposed for data centres are in the last column.</p>
+    <div class="city cityhead" aria-hidden="true"><span>City and price</span><span></span><span class="r">Per year</span><span>What feeds the grid</span><span>For data centres</span></div>
+    <div id="cities"></div>
+    <h3>How new sites get power</h3>
+    <div id="supply"></div>
+    <p id="supply-note"></p>
+    <details class="notes"><summary>How these are worked out</summary>
+      <ul class="method">
+        <li>All figures assume a site runs at 85% of its size on average, the level used in the price study.</li>
+        <li>Prices are standard April 2025 rates for a 50 MW customer, before tax. Smaller sites pay more, and large ones often negotiate. Hydro-Québec's site blocks visitors from outside Canada, so the prices were read from a published copy.</li>
+        <li>Grid mixes are 2021 figures from the Canada Energy Regulator.</li>
+        <li>The building cost is one contractor's 2026 estimate for Canada. Computers can cost more than the building.</li>
+        <li>Homes use the 2019 national average of 39.8 GJ of electricity a year. That is higher in Quebec, where many homes heat with electricity.</li>
+      </ul>
+      <p class="sources" id="power-src"></p>
+    </details>
   </section>
   <section id="projects" aria-labelledby="h-proj">
     <h2 id="h-proj">Projects</h2>

@@ -53,7 +53,7 @@ function start() {
   $('use').append(el('option', { value: '' }, 'All'), ...[...new Set(all.map(p => p.use))].sort().map(u => el('option', { value: u }, u)));
   $('prov').onchange = $('sort').onchange = $('use').onchange = $('find').oninput = () => { showAll = false; list(); };
   $('all').onclick = () => { showAll = true; list(); };
-  list(); chart(dated);
+  list(); chart(dated); power(all);
 }
 
 function list() {
@@ -73,7 +73,7 @@ function row(p) {
     el('summary', {}, el('span', { class: 'name' }, el('b', {}, p.name), el('span', {}, `${p.place}, ${p.prov}`)),
       el('span', { class: 'st' }, el('i', { class: 'dot', color: p.stage }), STAGES[p.stage]), el('span', { class: 'r mw' }, mw(p.mw)), el('span', { class: 'r co' }, money(p.cost)), el('span', { class: 'fi' }, FUND[p.funding]), el('span', { class: 'caret' })),
     el('div', { class: 'more' }, el('p', { class: 'why' }, p.why),
-      el('dl', {}, ...def('Owner', p.owner), ...def('Type', p.use), ...def('Builder', p.builder), ...def('Customer', p.customer), ...def('Financing', p.fundingNote)),
+      el('dl', {}, ...def('Owner', p.owner), ...def('Type', p.use), ...def('Builder', p.builder), ...def('Customer', p.customer), ...def('Power source', p.supply), ...def('Financing', p.fundingNote)),
       el('div', {}, el('dl', {}, ...def('Date', dates), ...def('What the cost covers', p.costNote), ...def('What the size measures', p.mwNote)),
         el('ul', { class: 'checks' }, check('Power secured', p.power), check('Permits in place', p.permits), check('Work on site', p.build))),
       el('p', { class: 'sources' }, ...p.src.map(s => el('a', { href: DATA.sources[s][1], target: '_blank', rel: 'noopener' }, DATA.sources[s][0])))));
@@ -95,4 +95,40 @@ function chart(rows) {
   });
   const axis = el('div', { class: 'lane' }, ...years.map(y => { const s = el('span', {}, String(y)); s.style.left = x(y) + '%'; return s; }));
   plot.append(el('div', { class: 'row axis', 'aria-hidden': 'true' }, el('div'), axis)); $('chart').append(plot);
+}
+
+// What a megawatt means. Every figure assumes the load factor the price study used.
+function power(all) {
+  const P = DATA.power, hours = 8760 * P.loadFactor, homes = size => +(size * 1000 * hours / P.homeKwh).toPrecision(2);
+  const bill = (size, cents) => size * 1000 * hours * cents / 100 / 1e6;
+  const dollars = m => m >= 999.5 ? `$${+(m / 1000).toFixed(1)}B` : m >= 10 ? `$${Math.round(m)}M` : `$${m.toFixed(1)}M`;
+  $('mw-note').textContent = `One megawatt (MW), used the way a data centre uses it, is about as much electricity as ${homes(1)} Canadian homes.`;
+  const draw = size => {
+    [...$('sizes').children].forEach(b => b.setAttribute('aria-pressed', +b.dataset.size === size));
+    const n = homes(size), low = P.cities[0], high = P.cities[P.cities.length - 1];
+    $('facts').replaceChildren(...[
+      [n.toLocaleString('en-CA'), 'Canadian homes use about this much electricity'],
+      [`${dollars(size * P.build[0])} to ${dollars(size * P.build[1])}`, 'to build, before land and computers'],
+      [`${dollars(bill(size, low.cents))} to ${dollars(bill(size, high.cents))}`, `a year for power, from ${low.city} to ${high.city}`]
+    ].map(([v, t]) => el('div', {}, el('b', {}, v), el('span', {}, t))));
+    $('cities').replaceChildren(...P.cities.map(c => {
+      const fill = el('div', { class: 'fill' }); fill.style.width = c.cents / high.cents * 100 + '%';
+      return el('div', { class: 'city' }, el('div', {}, el('b', {}, c.city), el('small', {}, `${c.cents.toFixed(1)}¢ per kWh`)), el('div', { class: 'track' }, fill), el('div', { class: 'val' }, dollars(bill(size, c.cents))),
+        el('div', { class: 'grid' }, el('a', { href: c.cer, target: '_blank', rel: 'noopener' }, c.grid)), el('div', { class: 'next' }, c.next));
+    }));
+  };
+  for (const s of [1, 30, 100, 300, 1000]) {
+    const b = el('button', { type: 'button', 'data-size': s }, mw(s)); b.onclick = () => draw(s); $('sizes').append(b);
+  }
+  draw(100);
+
+  const kinds = ['Grid', 'Grid and own plant', 'Own power plant', 'Not recorded'];
+  const rows = ['construction', 'proposed'].map(s => { const l = all.filter(p => p.stage === s); return [s, l, l.reduce((a, p) => a + (p.mw || 0), 0)]; });
+  $('supply').append(...rows.map(([s, l, total]) => el('div', { class: 'mix' }, el('b', {}, STAGES[s]), el('div', { class: 'stack' }, ...kinds.map((k, i) => {
+    const part = l.filter(p => p.supply === k).reduce((a, p) => a + (p.mw || 0), 0); if (!part) return null;
+    const seg = el('span', { class: 's' + i, title: `${k}: ${round(part)}` }, part / total > .1 ? Math.round(part / total * 100) + '%' : ''); seg.style.flexGrow = part; return seg;
+  })))), el('p', { class: 'key' }, ...kinds.filter(k => rows.some(([, l]) => l.some(p => p.supply === k && p.mw))).map(k => el('span', {}, el('i', { class: 's' + kinds.indexOf(k) }), k))));
+  const prop = rows[1], self = prop[1].filter(p => /own/i.test(p.supply)).reduce((a, p) => a + (p.mw || 0), 0);
+  $('supply-note').textContent = `${Math.round(self / prop[2] * 100)}% of proposed power would come partly or fully from plants built for the site, mostly gas. Meta's campus is the whole "grid and own plant" share of what is being built. Grid connections take years, and Alberta puts projects with their own power first.`;
+  $('power-src').append(...P.sources.map(([t, u]) => el('a', { href: u, target: '_blank', rel: 'noopener' }, t)));
 }

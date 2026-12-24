@@ -514,7 +514,8 @@
     "yondr-ground",
     "yondr-power"
    ],
-   "use": "Colocation"
+   "use": "Colocation",
+   "supply": "Grid"
   },
   {
    "id": "cambridge",
@@ -545,7 +546,8 @@
     "cambridge",
     "cambridge-mw"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Grid"
   },
   {
    "id": "qscale-a",
@@ -575,7 +577,8 @@
     "qscale-a",
     "qscale-loan"
    ],
-   "use": "Colocation"
+   "use": "Colocation",
+   "supply": "Grid"
   },
   {
    "id": "bell-sherwood",
@@ -610,7 +613,8 @@
     "bell-nov",
     "bell-tenants"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Grid"
   },
   {
    "id": "meta",
@@ -643,7 +647,8 @@
     "alberta",
     "metacp"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Grid and own plant"
   },
   {
    "id": "cal3",
@@ -678,7 +683,8 @@
     "cal3-page",
     "alberta"
    ],
-   "use": "Colocation"
+   "use": "Colocation",
+   "supply": "Grid"
   },
   {
    "id": "qscale-b",
@@ -709,7 +715,8 @@
     "qscale-a",
     "gs"
    ],
-   "use": "Colocation"
+   "use": "Colocation",
+   "supply": "Grid"
   },
   {
    "id": "vantage",
@@ -742,7 +749,8 @@
     "vantage",
     "qscale-a"
    ],
-   "use": "Colocation"
+   "use": "Colocation",
+   "supply": "Grid"
   },
   {
    "id": "kamloops",
@@ -776,7 +784,8 @@
     "kam-mw",
     "kam-26"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Grid"
   },
   {
    "id": "bitdeer",
@@ -810,7 +819,8 @@
     "dcintel",
     "bitq2"
    ],
-   "use": "Crypto"
+   "use": "Crypto",
+   "supply": "Own power plant"
   },
   {
    "id": "bell-expansion",
@@ -838,7 +848,8 @@
     "national",
     "bell-nov"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Own power plant"
   },
   {
    "id": "keephills",
@@ -866,7 +877,8 @@
     "keep-watch",
     "alberta"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Grid and own plant"
   },
   {
    "id": "heartland",
@@ -894,7 +906,8 @@
     "alberta",
     "dcintel"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Grid and own plant"
   },
   {
    "id": "indus",
@@ -921,7 +934,8 @@
     "alberta",
     "dcintel"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Own power plant"
   },
   {
    "id": "wonder",
@@ -956,7 +970,8 @@
     "wv-watch",
     "alberta"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Own power plant"
   },
   {
    "id": "buzz",
@@ -985,7 +1000,8 @@
    "src": [
     "hive"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Grid"
   },
   {
    "id": "saintjohn",
@@ -1016,7 +1032,8 @@
     "sj-cost",
     "sj-fed"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Grid and own plant"
   },
   {
    "id": "olds",
@@ -1043,7 +1060,8 @@
     "olds-cbc",
     "olds-watch"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Own power plant"
   },
   {
    "id": "kineticor",
@@ -1069,7 +1087,8 @@
    "src": [
     "alberta"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Grid and own plant"
   },
   {
    "id": "jetai",
@@ -1095,7 +1114,8 @@
    "src": [
     "national"
    ],
-   "use": "AI"
+   "use": "AI",
+   "supply": "Own power plant"
   },
   {
    "id": "ms-vaughan",
@@ -1125,7 +1145,8 @@
    "src": [
     "msv",
     "ms19"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "ms-markham",
@@ -1152,7 +1173,8 @@
    "src": [
     "ms19",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "ms-etobicoke",
@@ -1182,7 +1204,8 @@
    "src": [
     "mse",
     "ms19"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "ms-donnacona",
@@ -1209,7 +1232,8 @@
    "src": [
     "msd",
     "msq"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "ms-lorette",
@@ -1239,7 +1263,8 @@
    "src": [
     "msl",
     "msq"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "ms-levis",
@@ -1266,7 +1291,8 @@
    "src": [
     "msc",
     "msq"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "ms-augustin",
@@ -1292,7 +1318,8 @@
    "why": "Named in the 2023 plan with three other Quebec sites. No construction update was found.",
    "src": [
     "msq"
-   ]
+   ],
+   "supply": "Not recorded"
   },
   {
    "id": "azure",
@@ -1318,7 +1345,8 @@
    "why": "Two running cloud regions, Canada Central and Canada East. Microsoft does not publish their size.",
    "src": [
     "azure"
-   ]
+   ],
+   "supply": "Not recorded"
   },
   {
    "id": "aws-mtl",
@@ -1345,7 +1373,8 @@
    "src": [
     "awsm",
     "awsc"
-   ]
+   ],
+   "supply": "Not recorded"
   },
   {
    "id": "aws-cal",
@@ -1372,7 +1401,8 @@
    "src": [
     "awsc",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "google-b",
@@ -1399,7 +1429,8 @@
    "src": [
     "goog",
     "googn"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "google-c",
@@ -1425,7 +1456,8 @@
    "why": "Two running cloud regions. Google does not publish their size.",
    "src": [
     "gcp"
-   ]
+   ],
+   "supply": "Not recorded"
   },
   {
    "id": "oracle",
@@ -1451,7 +1483,8 @@
    "why": "Two running cloud regions. Oracle does not publish their size.",
    "src": [
     "orc"
-   ]
+   ],
+   "supply": "Not recorded"
   },
   {
    "id": "everwind",
@@ -1482,7 +1515,8 @@
     "ew",
     "ewb",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "everwind-2",
@@ -1512,7 +1546,8 @@
    "src": [
     "ew",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "telus-rim",
@@ -1539,7 +1574,8 @@
    "src": [
     "trim",
     "north"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "telus-kam",
@@ -1570,7 +1606,8 @@
     "telk",
     "teln",
     "telw"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "m3",
@@ -1598,7 +1635,8 @@
     "telw",
     "teln",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "georgia",
@@ -1626,7 +1664,8 @@
     "telw",
     "teln",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "bell-k1",
@@ -1653,7 +1692,8 @@
    "src": [
     "groq",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "bell-mer",
@@ -1680,7 +1720,8 @@
    "src": [
     "mer",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "bell-k3",
@@ -1707,7 +1748,8 @@
    "src": [
     "groq",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "bell-bc",
@@ -1734,7 +1776,8 @@
    "src": [
     "groq",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "bell-ross",
@@ -1761,7 +1804,8 @@
    "src": [
     "ross",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "algoma",
@@ -1791,7 +1835,8 @@
    "src": [
     "algoma",
     "national"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "stack-1",
@@ -1817,7 +1862,8 @@
    "why": "Running since September 2023.",
    "src": [
     "stack1"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "stack-2",
@@ -1844,7 +1890,8 @@
    "src": [
     "stack2",
     "stack1"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "northvault",
@@ -1873,7 +1920,8 @@
    "why": "Announced in June 2026, with 4 MW reported available now and the rest by the third quarter of 2027.",
    "src": [
     "north"
-   ]
+   ],
+   "supply": "Not recorded"
   },
   {
    "id": "prologis",
@@ -1900,7 +1948,8 @@
    "src": [
     "prol",
     "prol2"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "compass",
@@ -1926,7 +1975,8 @@
    "why": "A converted logistics building bought in 2020.",
    "src": [
     "comp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "55h",
@@ -1952,7 +2002,8 @@
    "why": "Running, with capacity being added in phases.",
    "src": [
     "55h"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "burlington",
@@ -1979,7 +2030,8 @@
    "src": [
     "burl",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "buzz-eto",
@@ -2006,7 +2058,8 @@
    "src": [
     "buzz72",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "steelport",
@@ -2033,7 +2086,8 @@
    "src": [
     "steel",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "equinix-tor",
@@ -2060,7 +2114,8 @@
    "src": [
     "eqt",
     "eqb"
-   ]
+   ],
+   "supply": "Not recorded"
   },
   {
    "id": "dlr-tor",
@@ -2086,7 +2141,8 @@
    "why": "Three running sites, including 151 Front Street, a main network hub.",
    "src": [
     "dlr"
-   ]
+   ],
+   "supply": "Not recorded"
   },
   {
    "id": "ovh",
@@ -2113,7 +2169,8 @@
    "src": [
     "ovh",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "van-qc",
@@ -2140,7 +2197,8 @@
    "src": [
     "vantage",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "van-m1",
@@ -2167,7 +2225,8 @@
    "src": [
     "vantage",
     "gdc"
-   ]
+   ],
+   "supply": "Not recorded"
   },
   {
    "id": "van-m2",
@@ -2194,7 +2253,8 @@
    "src": [
     "vantage",
     "gdc"
-   ]
+   ],
+   "supply": "Not recorded"
   },
   {
    "id": "van-m3",
@@ -2221,7 +2281,8 @@
    "src": [
     "vqc6",
     "vantage"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "cologix8",
@@ -2247,7 +2308,8 @@
    "why": "Built for AI computing. A pension fund is the lender.",
    "src": [
     "cx8"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "cologix9",
@@ -2273,7 +2335,8 @@
    "why": "Built for a single customer.",
    "src": [
     "cx9"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "mtl2",
@@ -2299,7 +2362,8 @@
    "why": "Open since 2019 in the former Montreal Gazette building.",
    "src": [
     "mtl2"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "compass-mtl",
@@ -2325,7 +2389,8 @@
    "why": "Two running sites. No size was found.",
    "src": [
     "gdc"
-   ]
+   ],
+   "supply": "Not recorded"
   },
   {
    "id": "gatineau",
@@ -2351,7 +2416,8 @@
    "why": "Stuck without power from Hydro-Québec in the latest report found, from June 2025.",
    "src": [
     "gat"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "keel-ai",
@@ -2378,7 +2444,8 @@
    "src": [
     "keel2",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "keel-sher",
@@ -2405,7 +2472,8 @@
    "src": [
     "keel2",
     "keel"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "keel-baie",
@@ -2432,7 +2500,8 @@
    "src": [
     "keel3",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "keel-magog",
@@ -2459,7 +2528,8 @@
    "src": [
     "keel",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "hive-lach",
@@ -2485,7 +2555,8 @@
    "why": "A running bitcoin mine. Its waste heat warms the factory next door.",
    "src": [
     "hive10k"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "sato",
@@ -2512,7 +2583,8 @@
    "src": [
     "sato",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "iren-pg",
@@ -2539,7 +2611,8 @@
    "src": [
     "irpg",
     "ir10k"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "iren-mac",
@@ -2566,7 +2639,8 @@
    "src": [
     "ir10k",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "iren-can",
@@ -2593,7 +2667,8 @@
    "src": [
     "ir10k",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "dmg",
@@ -2620,7 +2695,8 @@
    "src": [
     "dmg",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "equinix-wpg",
@@ -2647,7 +2723,8 @@
    "src": [
     "eqb",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "moosejaw",
@@ -2674,7 +2751,8 @@
    "src": [
     "moose",
     "moose2"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "hive-nb",
@@ -2701,7 +2779,8 @@
    "src": [
     "hive10k",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "crossriver",
@@ -2728,7 +2807,8 @@
    "src": [
     "cross",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "genesee",
@@ -2755,7 +2835,8 @@
    "src": [
     "gen",
     "ysp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "wildrose",
@@ -2783,7 +2864,8 @@
     "wild",
     "aeso",
     "alberta"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "malachite",
@@ -2813,7 +2895,8 @@
    "src": [
     "mal",
     "alberta"
-   ]
+   ],
+   "supply": "Grid and own plant"
   },
   {
    "id": "travers",
@@ -2841,7 +2924,8 @@
     "trav",
     "ysp",
     "cult"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "newell",
@@ -2867,7 +2951,8 @@
    "why": "A grid request with no company named in the record found.",
    "src": [
     "cult"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "goldfinch",
@@ -2894,7 +2979,8 @@
    "src": [
     "gold",
     "alberta"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "resilion",
@@ -2921,7 +3007,8 @@
    "src": [
     "res",
     "aeso"
-   ]
+   ],
+   "supply": "Own power plant"
   },
   {
    "id": "hubone",
@@ -2947,7 +3034,8 @@
    "why": "A mixed AI and bitcoin proposal with its own gas plant.",
    "src": [
     "cult"
-   ]
+   ],
+   "supply": "Own power plant"
   },
   {
    "id": "rimbey",
@@ -2975,7 +3063,8 @@
     "rim",
     "aeso",
     "ysp"
-   ]
+   ],
+   "supply": "Own power plant"
   },
   {
    "id": "chestermere",
@@ -3002,7 +3091,8 @@
    "src": [
     "cult",
     "ches"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "foothills",
@@ -3028,7 +3118,8 @@
    "why": "One of several Beacon campuses in Alberta. The province lists it as proposed.",
    "src": [
     "cult"
-   ]
+   ],
+   "supply": "Own power plant"
   },
   {
    "id": "harry",
@@ -3054,7 +3145,8 @@
    "why": "One of several Beacon campuses in Alberta. The province lists it as proposed.",
    "src": [
     "cult"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "saunders",
@@ -3080,7 +3172,8 @@
    "why": "One of several Beacon campuses in Alberta. The province lists it as proposed.",
    "src": [
     "cult"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "mihta",
@@ -3107,7 +3200,8 @@
    "src": [
     "mih",
     "ysp"
-   ]
+   ],
+   "supply": "Grid and own plant"
   },
   {
    "id": "tne",
@@ -3134,7 +3228,8 @@
    "src": [
     "tne",
     "alberta"
-   ]
+   ],
+   "supply": "Grid and own plant"
   },
   {
    "id": "stratgrid",
@@ -3161,7 +3256,8 @@
    "src": [
     "strat",
     "ysp"
-   ]
+   ],
+   "supply": "Own power plant"
   },
   {
    "id": "forge",
@@ -3191,7 +3287,8 @@
    "src": [
     "nf",
     "bb"
-   ]
+   ],
+   "supply": "Own power plant"
   },
   {
    "id": "blackbear",
@@ -3222,7 +3319,8 @@
     "bb",
     "aeso",
     "ysp"
-   ]
+   ],
+   "supply": "Own power plant"
   },
   {
    "id": "ampbase",
@@ -3248,7 +3346,8 @@
    "why": "Zoning change at first reading in July 2026.",
    "src": [
     "amp"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "captus",
@@ -3275,7 +3374,8 @@
    "src": [
     "cap",
     "ysp"
-   ]
+   ],
+   "supply": "Grid and own plant"
   },
   {
    "id": "prairiesky",
@@ -3302,7 +3402,8 @@
    "src": [
     "cult",
     "dcintel"
-   ]
+   ],
+   "supply": "Not recorded"
   },
   {
    "id": "havenz",
@@ -3329,7 +3430,8 @@
    "src": [
     "hav",
     "ysp"
-   ]
+   ],
+   "supply": "Own power plant"
   },
   {
    "id": "ktech",
@@ -3356,7 +3458,8 @@
    "src": [
     "dcintel",
     "alberta"
-   ]
+   ],
+   "supply": "Own power plant"
   },
   {
    "id": "bitrock",
@@ -3382,7 +3485,8 @@
    "why": "Early plan with its own gas power.",
    "src": [
     "bitr"
-   ]
+   ],
+   "supply": "Own power plant"
   },
   {
    "id": "crusoe",
@@ -3409,7 +3513,8 @@
    "src": [
     "cru",
     "ysp"
-   ]
+   ],
+   "supply": "Own power plant"
   },
   {
    "id": "clive",
@@ -3435,7 +3540,8 @@
    "why": "A small modular site with a 19.8 MW gas generator. No approvals yet.",
    "src": [
     "cliv"
-   ]
+   ],
+   "supply": "Own power plant"
   },
   {
    "id": "walton",
@@ -3461,7 +3567,8 @@
    "why": "An application to allow data centres on about 253 hectares.",
    "src": [
     "walt"
-   ]
+   ],
+   "supply": "Grid and own plant"
   },
   {
    "id": "penhold",
@@ -3487,7 +3594,8 @@
    "why": "Red Deer County council rejected it in December 2026 after residents objected.",
    "src": [
     "pen"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "hut-mh",
@@ -3513,7 +3621,8 @@
    "why": "A bitcoin mine running since 2018.",
    "src": [
     "hut"
-   ]
+   ],
+   "supply": "Grid"
   },
   {
    "id": "hut-dr",
@@ -3539,7 +3648,112 @@
    "why": "A bitcoin mine restarted in March 2026 after two years idle.",
    "src": [
     "hut"
-   ]
+   ],
+   "supply": "Grid"
   }
- ]
+ ],
+ "power": {
+  "loadFactor": 0.85,
+  "homeKwh": 11056,
+  "build": [
+   7,
+   12
+  ],
+  "cities": [
+   {
+    "city": "Winnipeg",
+    "prov": "MB",
+    "cents": 5.09,
+    "grid": "Over 96% hydro",
+    "next": "Price reported to double above 5 MW since June 2026",
+    "cer": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/provincial-territorial-energy-profiles/provincial-territorial-energy-profiles-manitoba.html"
+   },
+   {
+    "city": "Montreal",
+    "prov": "QC",
+    "cents": 5.52,
+    "grid": "94% hydro",
+    "next": "About 13¢ proposed for data centres above 5 MW",
+    "cer": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/provincial-territorial-energy-profiles/provincial-territorial-energy-profiles-quebec.html"
+   },
+   {
+    "city": "Vancouver",
+    "prov": "BC",
+    "cents": 6.72,
+    "grid": "Mostly hydro",
+    "next": "New power is rationed: 400 MW over two years",
+    "cer": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/provincial-territorial-energy-profiles/provincial-territorial-energy-profiles-british-columbia.html"
+   },
+   {
+    "city": "Calgary",
+    "prov": "AB",
+    "cents": 7.99,
+    "grid": "63% gas and 22% coal. Coal ended in 2024.",
+    "next": "Sites that bring their own power go first",
+    "cer": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/provincial-territorial-energy-profiles/provincial-territorial-energy-profiles-alberta.html"
+   },
+   {
+    "city": "Regina",
+    "prov": "SK",
+    "cents": 8.05,
+    "grid": "44% gas and 41% coal",
+    "next": "New projects must bring their own power",
+    "cer": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/provincial-territorial-energy-profiles/provincial-territorial-energy-profiles-saskatchewan.html"
+   },
+   {
+    "city": "Moncton",
+    "prov": "NB",
+    "cents": 10.63,
+    "grid": "40% nuclear, 27% fossil fuels, 23% hydro",
+    "next": "Provincial approval needed for every site",
+    "cer": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/provincial-territorial-energy-profiles/provincial-territorial-energy-profiles-new-brunswick.html"
+   },
+   {
+    "city": "Toronto",
+    "prov": "ON",
+    "cents": 12.66,
+    "grid": "55% nuclear and 24% hydro",
+    "next": "At least about 16¢ proposed for data centres",
+    "cer": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/provincial-territorial-energy-profiles/provincial-territorial-energy-profiles-ontario.html"
+   },
+   {
+    "city": "Halifax",
+    "prov": "NS",
+    "cents": 13.43,
+    "grid": "About 55% coal, with gas, wind and hydro",
+    "next": "No data centre rules yet",
+    "cer": "https://www.cer-rec.gc.ca/en/data-analysis/energy-markets/provincial-territorial-energy-profiles/provincial-territorial-energy-profiles-nova-scotia.html"
+   }
+  ],
+  "sources": [
+   [
+    "Hydro-Québec price comparison, April 2025 (Canada only)",
+    "https://www.hydroquebec.com/data/documents-donnees/pdf/comparaison-prix-2025-en.pdf"
+   ],
+   [
+    "D-Central: copy of the 50 MW price table",
+    "https://d-central.tech/canada-electricity-rates-for-miners/"
+   ],
+   [
+    "Natural Resources Canada: household energy use, 2019",
+    "https://oee.nrcan.gc.ca/publications/statistics/sheu/2019/"
+   ],
+   [
+    "HKC Construction: Canadian building costs, 2026",
+    "https://www.hkcconstruction.com/blogs/data-center-construction-costs-canada-2026-real-numbers-you-need"
+   ],
+   [
+    "York Street Power: rules by province",
+    "https://www.yorkstreetpower.com/dispatch"
+   ],
+   [
+    "Northern Signal: Quebec's proposed rate",
+    "https://northernsignal.ca/atlas/canada-ai-data-centre-power-2026"
+   ],
+   [
+    "AI Magazine Canada: provincial rules",
+    "https://aimagazine.ca/ai-in-business/ai-data-centres/canada-data-centre-map-built-blocked-waiting/"
+   ]
+  ]
+ }
 }
