@@ -1,0 +1,745 @@
+{
+ "checked": "2026-12-24",
+ "sources": {
+  "yondr-ground": [
+   "DCD: Yondr breaks ground in Toronto",
+   "https://www.datacenterdynamics.com/en/news/yondr-breaks-ground-on-27mw-data-center-in-toronto-canada"
+  ],
+  "yondr-power": [
+   "Baxtel: Toronto site powered up, Apr 2026",
+   "https://baxtel.com/news/yondr-brings-27mw-toronto-data-center-online"
+  ],
+  "cpp": [
+   "CPP Investments release, Jul 2025",
+   "https://www.related.com/press-releases/2025-07-31/cpp-investments-commits-225-million-construction-financing-ontario-data"
+  ],
+  "cambridge": [
+   "Baxtel: CoreWeave Cambridge",
+   "https://baxtel.com/data-center/coreweave-cambridge-ontario"
+  ],
+  "cambridge-mw": [
+   "DCD: 54 MW or 64 MW",
+   "https://www.datacenterdynamics.com/en/news/canadian-pension-fund-invests-225m-in-expansion-of-canadian-data-center/"
+  ],
+  "qscale-a": [
+   "Baxtel: QScale Building A phases",
+   "https://baxtel.com/data-center/qscale-levis-q01-building-a"
+  ],
+  "qscale-loan": [
+   "Canadian Manufacturing: QScale credit facility",
+   "https://www.canadianmanufacturing.com/manufacturing/qscale-secures-up-to-320m-in-funding-304504/"
+  ],
+  "qscale-b": [
+   "QScale release, Jun 2026",
+   "https://www.qscale.com/news/q01-building-b-60mw-ai-ready-infrastructure"
+  ],
+  "bell-mar": [
+   "BCE release, Mar 2026",
+   "https://www.bce.ca/news-and-media/newsroom?article=bell-ai-fabric-expands-national-network-with-300-mw-data-centre-in-saskatchewan"
+  ],
+  "bell-bird": [
+   "JOC: Bird chosen as builder, May 2026",
+   "https://canada.constructconnect.com/joc/news/projects/2026/05/bird-selected-for-massive-bell-canada-data-centre-build-in-saskatchewan"
+  ],
+  "bell-nov": [
+   "JOC: opposition and progress, Nov 2026",
+   "https://canada.constructconnect.com/joc/news/projects/2026/11/bells-data-centre-in-saskatchewan-faces-opposition"
+  ],
+  "bell-sept": [
+   "Saskatchewan release, Sep 2026",
+   "https://www.saskatchewan.ca/government/news-and-media/2026/september/14/single-largest-private-sector-capital-investment-in-history-of-canada-through-bell-ais-saskatchewan"
+  ],
+  "national": [
+   "AI Magazine Canada: national status record, Nov 2026",
+   "https://aimagazine.ca/ai-in-business/ai-data-centres/canada-data-centre-map-built-blocked-waiting/"
+  ],
+  "meta": [
+   "Meta release, Jul 2026",
+   "https://about.fb.com/news/2026/07/breaking-ground-on-metas-first-data-center-in-canada/"
+  ],
+  "meta-reg": [
+   "Alberta Major Projects: Meta",
+   "https://majorprojects.alberta.ca/details/Meta-Data-Centre/12183"
+  ],
+  "clark": [
+   "Clark Builders project page",
+   "https://www.clarkbuilders.com/sturgeon-data-centre"
+  ],
+  "alberta": [
+   "FlossyPurse: 78 Alberta sites checked, Nov 2026",
+   "https://tamrack.ca/reports/datacentres"
+  ],
+  "cal3-24": [
+   "DCD: CAL-3 announced",
+   "https://www.datacenterdynamics.com/en/news/canadas-estruxture-to-build-90mw-data-center-in-calgary/"
+  ],
+  "cal3-26": [
+   "eStruxture release, May 2026",
+   "https://www.estruxture.com/press-releases/estruxture-announces-coreweave-as-anchor-tenant-for-cal-3-its-landmark-ai-ready-facility-in-alberta"
+  ],
+  "cal3-page": [
+   "eStruxture: CAL-3 page",
+   "https://www.estruxture.com/data-centers/calgary/cal-3"
+  ],
+  "vantage": [
+   "RENX: Vantage commits $500M",
+   "https://renx.ca/vantage-commits-500m-to-build-out-major-quebec-data-centre-complex"
+  ],
+  "kam-25": [
+   "CBC: Bell's six B.C. sites, 2025",
+   "https://www.cbc.ca/news/canada/british-columbia/bell-ai-new-data-centres-bc-1.7546516"
+  ],
+  "kam-mw": [
+   "DCD: Bell's B.C. sites and sizes",
+   "https://www.datacenterdynamics.com/en/news/bell-ai-fabric-bell-canada-plans-ai-data-center-supercluster-with-500mw-in-british-columbia/"
+  ],
+  "kam-26": [
+   "BeBeez: Kamloops groundbreaking, Apr 2026",
+   "https://bebeez.eu/2026/04/14/bell-canada-breaks-ground-on-data-center-in-kamloops-british-columbia/"
+  ],
+  "dcintel": [
+   "DC Intel: likely to proceed, Sep 2026",
+   "https://www.dctalent.ca/insights/projects-most-likely-to-proceed/"
+  ],
+  "keep-mou": [
+   "TransAlta release, Feb 2026",
+   "https://transalta.com/newsroom/transalta-enters-memorandum-of-understanding-for-data-centre-development-at-keephills-site-with-potential-to-scale-up-to-1-gw"
+  ],
+  "keep-watch": [
+   "Alberta Data Centre Watch: Keephills",
+   "https://albertadatacentrewatch.ca/projects/keephills-data-centre/"
+  ],
+  "beacon-h": [
+   "Culture Alberta: Beacon Heartland",
+   "https://www.culturealberta.com/tools/alberta-data-centres/beacon-heartland"
+  ],
+  "wv-cbc": [
+   "CBC: Wonder Valley timeline, Jun 2026",
+   "https://www.cbc.ca/news/canada/edmonton/wonder-valley-newsletter-open-house-9.7217459"
+  ],
+  "wv-watch": [
+   "Alberta Data Centre Watch: Wonder Valley",
+   "https://albertadatacentrewatch.ca/projects/wonder-valley-ai-data-centre-park/"
+  ],
+  "hive": [
+   "Yahoo Finance: HIVE's Toronto-area plan, May 2026",
+   "https://finance.yahoo.com/sectors/technology/articles/hive-announces-2-5b-ai-173913408.html"
+  ],
+  "sj-cbc": [
+   "CBC: Saint John proposal, Apr 2026",
+   "https://www.cbc.ca/news/canada/new-brunswick/saint-john-data-centre-9.7167767"
+  ],
+  "sj-cost": [
+   "Saint John Daily: $2B figure",
+   "https://saintjohndaily.ca/saint-john-residents-rally-against-2-billion-spruce-lake-data-centre/"
+  ],
+  "sj-fed": [
+   "Yahoo News: no federal assessment, Dec 2026",
+   "https://ca.news.yahoo.com/proposed-saint-john-data-centre-213545712.html"
+  ],
+  "olds-cbc": [
+   "CBC: Olds power plant rejected",
+   "https://www.cbc.ca/news/canada/calgary/alberta-utilities-commission-rejects-power-plant-for-olds-data-centre-plan-9.7310209"
+  ],
+  "olds-watch": [
+   "Alberta Data Centre Watch: Olds",
+   "https://albertadatacentrewatch.ca/projects/synapse-olds-data-centre/"
+  ],
+  "bell-tenants": [
+   "DMC Education: who pays for what at Bell's site",
+   "https://dmc-education.com/2026/08/13/top-50-data-centre-construction-projects-in-canada-2026-cost-capacity-clients-contractors/"
+  ]
+ },
+ "projects": [
+  {
+   "id": "yondr",
+   "name": "Yondr Toronto",
+   "owner": "Yondr Group",
+   "place": "Toronto",
+   "prov": "ON",
+   "stage": "operating",
+   "mw": 27,
+   "mwNote": "Site capacity",
+   "cost": null,
+   "costNote": "Not published",
+   "funding": "unknown",
+   "fundingNote": "No project financing found.",
+   "customer": "No named customer found.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": {
+    "t": 2026.5,
+    "label": "Ready by mid-2026"
+   },
+   "now": {
+    "t": 2026.3,
+    "label": "Powered up Apr 2026"
+   },
+   "why": "Powered up inside its original window. Confirmation of the first customer going live wasn't found.",
+   "src": [
+    "yondr-ground",
+    "yondr-power"
+   ]
+  },
+  {
+   "id": "cambridge",
+   "name": "Cambridge expansion",
+   "owner": "Related Digital, TowerBrook, Ascent",
+   "place": "Cambridge",
+   "prov": "ON",
+   "stage": "operating",
+   "mw": 54,
+   "mwNote": "CPP says 54 MW. An earlier developer release said 64 MW.",
+   "cost": null,
+   "costNote": "Total cost not published. The construction loan alone is $450M.",
+   "funding": "yes",
+   "fundingNote": "$450M construction loan: half from CPP Investments ($225M), half from Deutsche Bank.",
+   "customer": "CoreWeave, on a long-term lease signed before construction finished.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2025.6,
+    "label": "Delivered summer 2025"
+   },
+   "why": "The clearest financing on this list: a signed tenant first, then a bank and a pension fund lending against the lease.",
+   "src": [
+    "cpp",
+    "cambridge",
+    "cambridge-mw"
+   ]
+  },
+  {
+   "id": "qscale-a",
+   "name": "QScale Q01, Building A",
+   "owner": "QScale",
+   "place": "Lévis",
+   "prov": "QC",
+   "stage": "operating",
+   "mw": null,
+   "mwNote": "The 142 MW often quoted is for the whole campus, not this building.",
+   "cost": null,
+   "costNote": "Not published for this building",
+   "funding": "yes",
+   "fundingNote": "$170M credit facility closed in 2024 for phases 3 and 4, with up to $150M more that lenders haven't committed.",
+   "customer": "Not checked.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2026.0,
+    "label": "Phases 3 and 4 in service Jan 2026"
+   },
+   "why": "Built and paid for in phases, so each one was running before the next was added.",
+   "src": [
+    "qscale-a",
+    "qscale-loan"
+   ]
+  },
+  {
+   "id": "bell-sherwood",
+   "name": "Bell AI Fabric, phase 1",
+   "owner": "Bell Canada",
+   "place": "Near Regina",
+   "prov": "SK",
+   "stage": "construction",
+   "mw": 300,
+   "mwNote": "Power drawn from SaskPower",
+   "cost": 1.7,
+   "costNote": "Bell's own spending on the facility. Tenants are reported to supply and pay for the computers.",
+   "funding": "yes",
+   "fundingNote": "Debt and cash on hand, with about $1.3B of the $1.7B due in 2026. BCE is cutting debt over the same years.",
+   "customer": "Cerebras and CoreWeave.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": "Bird Construction",
+   "was": {
+    "t": 2027.5,
+    "label": "First hall by mid-2027"
+   },
+   "now": {
+    "t": 2027.5,
+    "label": "First hall by mid-2027"
+   },
+   "why": "Date unchanged since March. More than 1,100 workers were on site by November. Standing Buffalo Dakota Nation says its questions haven't been fully answered.",
+   "src": [
+    "bell-mar",
+    "bell-bird",
+    "bell-nov",
+    "bell-tenants"
+   ]
+  },
+  {
+   "id": "meta",
+   "name": "Meta Sturgeon County",
+   "owner": "Meta",
+   "place": "North of Edmonton",
+   "prov": "AB",
+   "stage": "construction",
+   "mw": 1000,
+   "mwNote": "Campus size stated by Meta",
+   "cost": 13,
+   "costNote": "Meta's total investment, described as more than $13B",
+   "funding": "yes",
+   "fundingNote": "Meta announced this as its own investment and has made its final decision to build. No outside lender was found.",
+   "customer": "Meta itself.",
+   "power": "part",
+   "permits": "part",
+   "build": "yes",
+   "builder": "Clark Builders and PCL Construction (joint venture)",
+   "was": null,
+   "now": {
+    "t": 2029.99,
+    "label": "Full construction through 2029"
+   },
+   "why": "970 MW of grid power is allocated, but the operator's list shows only 60 MW arriving in 2027 and 910 MW in 2030. The development permit is under appeal.",
+   "src": [
+    "meta",
+    "meta-reg",
+    "clark",
+    "alberta"
+   ]
+  },
+  {
+   "id": "cal3",
+   "name": "eStruxture CAL-3",
+   "owner": "eStruxture",
+   "place": "Balzac, near Calgary",
+   "prov": "AB",
+   "stage": "construction",
+   "mw": 90,
+   "mwNote": "Total building power, not computing load",
+   "cost": 0.75,
+   "costNote": "More than $750M as announced in 2024. In 2026 the company cited more than $1B invested in Alberta, which may include other sites.",
+   "funding": "unknown",
+   "fundingNote": "No financing specific to this project found.",
+   "customer": "CoreWeave, for part of phase 1.",
+   "power": "unknown",
+   "permits": "part",
+   "build": "yes",
+   "builder": null,
+   "was": {
+    "t": 2026.95,
+    "label": "Fall 2026"
+   },
+   "now": {
+    "t": 2026.95,
+    "label": "Fall 2026, opening not confirmed"
+   },
+   "why": "Due this fall and no opening announcement was found. A decision on its backup generators was still pending in November.",
+   "src": [
+    "cal3-24",
+    "cal3-26",
+    "cal3-page",
+    "alberta"
+   ]
+  },
+  {
+   "id": "qscale-b",
+   "name": "QScale Q01, Building B",
+   "owner": "QScale",
+   "place": "Lévis",
+   "prov": "QC",
+   "stage": "construction",
+   "mw": 60,
+   "mwNote": "Computing load",
+   "cost": 0.7,
+   "costNote": "QScale's figure for the build",
+   "funding": "unknown",
+   "fundingNote": "The 2024 credit facility was for Building A. No financing for Building B found.",
+   "customer": "No named customer found.",
+   "power": "unknown",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2027.9,
+    "label": "First of two phases, late 2027"
+   },
+   "why": "Under way since 2026. No earlier date was found to compare with.",
+   "src": [
+    "qscale-b",
+    "qscale-a"
+   ]
+  },
+  {
+   "id": "vantage",
+   "name": "Vantage QC24",
+   "owner": "Vantage Data Centers",
+   "place": "Quebec City",
+   "prov": "QC",
+   "stage": "construction",
+   "mw": 32,
+   "mwNote": "Computing load",
+   "cost": 0.5,
+   "costNote": "Vantage's investment in the fourth building",
+   "funding": "part",
+   "fundingNote": "Vantage announced the $500M itself. The $179M credit facility from 2024 was for the earlier building.",
+   "customer": "No named customer found.",
+   "power": "unknown",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": {
+    "t": 2027.15,
+    "label": "Early 2027"
+   },
+   "now": {
+    "t": 2027.15,
+    "label": "Early 2027"
+   },
+   "why": "Fourth building on a campus that already works. Date unchanged.",
+   "src": [
+    "vantage",
+    "qscale-a"
+   ]
+  },
+  {
+   "id": "kamloops",
+   "name": "Bell AI Fabric, Kamloops (TRU)",
+   "owner": "Bell Canada",
+   "place": "Kamloops",
+   "prov": "BC",
+   "stage": "construction",
+   "mw": 26,
+   "mwNote": "As announced in 2025",
+   "cost": null,
+   "costNote": "Not published",
+   "funding": "unknown",
+   "fundingNote": "No project financing found.",
+   "customer": "No named customer found.",
+   "power": "unknown",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": {
+    "t": 2026.95,
+    "label": "By end of 2026"
+   },
+   "now": {
+    "t": 2027.9,
+    "label": "Late 2027"
+   },
+   "why": "Announced for 2026, but ground was only broken in April 2026. No public explanation was found.",
+   "src": [
+    "kam-25",
+    "kam-mw",
+    "kam-26"
+   ]
+  },
+  {
+   "id": "bitdeer",
+   "name": "Bitdeer Fox Creek",
+   "owner": "Bitdeer",
+   "place": "Fox Creek",
+   "prov": "AB",
+   "stage": "construction",
+   "mw": 100,
+   "mwNote": "About 100 MW of computing, planned for crypto mining",
+   "cost": 0.214,
+   "costNote": "From Alberta's project registry",
+   "funding": "part",
+   "fundingNote": "Reported to have a disclosed capital plan. Lenders weren't checked.",
+   "customer": "Bitdeer's own mining.",
+   "power": "yes",
+   "permits": "part",
+   "build": "yes",
+   "builder": null,
+   "was": {
+    "t": 2027.45,
+    "label": "Power on by Q2 2027"
+   },
+   "now": {
+    "t": 2027.95,
+    "label": "Power on by Q4 2027"
+   },
+   "why": "Moved two quarters in the August 2026 results. Crypto rather than AI, but it competes for the same power and builders.",
+   "src": [
+    "alberta",
+    "dcintel"
+   ]
+  },
+  {
+   "id": "bell-expansion",
+   "name": "Bell AI Fabric, expansion",
+   "owner": "Bell Canada",
+   "place": "Near Regina",
+   "prov": "SK",
+   "stage": "proposed",
+   "mw": 900,
+   "mwNote": "Added to phase 1, for 1,200 MW in total",
+   "cost": null,
+   "costNote": "The $50B+ headline covers phase 1, this expansion and its power plants together.",
+   "funding": "no",
+   "fundingNote": "Non-binding agreement with the province. Depends on customers signing.",
+   "customer": "None announced for this phase.",
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": "Bird is Bell's preferred builder",
+   "was": null,
+   "now": null,
+   "why": "The $50B in the headlines is mostly this plan. The part being built is $1.7B.",
+   "src": [
+    "bell-sept",
+    "national"
+   ]
+  },
+  {
+   "id": "keephills",
+   "name": "Keephills",
+   "owner": "TransAlta, CPP Investments, Brookfield",
+   "place": "West of Edmonton",
+   "prov": "AB",
+   "stage": "proposed",
+   "mw": 230,
+   "mwNote": "First stage. Up to 1,000 MW discussed.",
+   "cost": 5,
+   "costNote": "Developer's projection for phase 1, over $5B",
+   "funding": "no",
+   "fundingNote": "Memorandum of understanding only. Final agreements still to be signed.",
+   "customer": "None announced.",
+   "power": "yes",
+   "permits": "part",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "One of only two projects with an Alberta grid allocation. Its grid dates were January 2027 and March 2028, and are now listed as under review.",
+   "src": [
+    "keep-mou",
+    "keep-watch",
+    "alberta"
+   ]
+  },
+  {
+   "id": "heartland",
+   "name": "Beacon Heartland",
+   "owner": "Beacon AI Centers",
+   "place": "North of Edmonton",
+   "prov": "AB",
+   "stage": "proposed",
+   "mw": 800,
+   "mwNote": "Data centre load. The gas plant is 920 MW.",
+   "cost": 13,
+   "costNote": "From Alberta's project registry. What it covers isn't stated.",
+   "funding": "no",
+   "fundingNote": "No financing or investment decision found.",
+   "customer": "None signed. Press reports of lease talks are unconfirmed.",
+   "power": "part",
+   "permits": "part",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Its gas plant was approved with conditions in October 2026, and site grading is permitted.",
+   "src": [
+    "beacon-h",
+    "alberta",
+    "dcintel"
+   ]
+  },
+  {
+   "id": "indus",
+   "name": "Beacon Indus",
+   "owner": "Beacon AI Centers",
+   "place": "East of Calgary",
+   "prov": "AB",
+   "stage": "proposed",
+   "mw": 1200,
+   "mwNote": "Data centre load. The gas plant is 1,494 MW.",
+   "cost": null,
+   "costNote": "Not published",
+   "funding": "no",
+   "fundingNote": "No financing or investment decision found.",
+   "customer": "None announced.",
+   "power": "part",
+   "permits": "part",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Its gas plant was approved with conditions in November 2026. It still needs a county development permit.",
+   "src": [
+    "alberta",
+    "dcintel"
+   ]
+  },
+  {
+   "id": "wonder",
+   "name": "Wonder Valley, phase 1",
+   "owner": "O'Leary Digital",
+   "place": "South of Grande Prairie",
+   "prov": "AB",
+   "stage": "proposed",
+   "mw": 1000,
+   "mwNote": "Up to 1,000 MW of computing load. First announced as 1,400 MW of power.",
+   "cost": null,
+   "costNote": "The $70B headline is for the full campus, not phase 1.",
+   "funding": "no",
+   "fundingNote": "No financing found.",
+   "customer": "None announced.",
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": {
+    "t": 2027.95,
+    "label": "Phase 1 finished in 2027"
+   },
+   "now": {
+    "t": 2029.0,
+    "label": "Hopes to start in 2029",
+    "start": true
+   },
+   "why": "The old date was for finishing and the new one is for starting, so the real delay is longer than the line. Three court challenges are open.",
+   "src": [
+    "wv-cbc",
+    "wv-watch",
+    "alberta"
+   ]
+  },
+  {
+   "id": "buzz",
+   "name": "BUZZ HPC Toronto area",
+   "owner": "HIVE Digital",
+   "place": "Greater Toronto Area",
+   "prov": "ON",
+   "stage": "proposed",
+   "mw": 320,
+   "mwNote": "Power allocation claimed by the company",
+   "cost": 3.5,
+   "costNote": "Company estimate for the full build",
+   "funding": "no",
+   "fundingNote": "No financing package found.",
+   "customer": "None announced for this site.",
+   "power": "part",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2027.95,
+    "label": "Second half of 2027"
+   },
+   "why": "A tight date: announced in May 2026 to open within about 18 months, and no construction start was found.",
+   "src": [
+    "hive"
+   ]
+  },
+  {
+   "id": "saintjohn",
+   "name": "Spruce Lake",
+   "owner": "Beacon and VoltaGrid",
+   "place": "Saint John",
+   "prov": "NB",
+   "stage": "proposed",
+   "mw": 390,
+   "mwNote": "Data centre and supporting power",
+   "cost": 2,
+   "costNote": "Figure given by VoltaGrid's CEO at a public meeting",
+   "funding": "no",
+   "fundingNote": "No financing found.",
+   "customer": "None announced.",
+   "power": "no",
+   "permits": "part",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2028.5,
+    "label": "Operating in 2028"
+   },
+   "why": "Ottawa decided in December 2026 not to run a federal assessment. Provincial review and local opposition continue.",
+   "src": [
+    "sj-cbc",
+    "sj-cost",
+    "sj-fed"
+   ]
+  },
+  {
+   "id": "olds",
+   "name": "Synapse Olds",
+   "owner": "Synapse",
+   "place": "Olds",
+   "prov": "AB",
+   "stage": "stopped",
+   "mw": 1000,
+   "mwNote": "As proposed",
+   "cost": null,
+   "costNote": "Not checked",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": "None announced.",
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "The Alberta Utilities Commission refused its 1,400 MW gas plant in August 2026. The site edge was about 30 metres from the nearest row of homes.",
+   "src": [
+    "olds-cbc",
+    "olds-watch"
+   ]
+  },
+  {
+   "id": "kineticor",
+   "name": "Rocky View Technology Park",
+   "owner": "Kineticor",
+   "place": "Rocky View County",
+   "prov": "AB",
+   "stage": "stopped",
+   "mw": 900,
+   "mwNote": "As proposed",
+   "cost": null,
+   "costNote": "Not checked",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": "None announced.",
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "County council voted 6 to 1 against the land plan in September 2025, mainly over its location and the effect on farmers.",
+   "src": [
+    "alberta"
+   ]
+  },
+  {
+   "id": "jetai",
+   "name": "Île-des-Chênes",
+   "owner": "Jet.AI and Consensus Core",
+   "place": "South of Winnipeg",
+   "prov": "MB",
+   "stage": "stopped",
+   "mw": 500,
+   "mwNote": "Size of its gas-turbine power plant",
+   "cost": null,
+   "costNote": "Not checked",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": "None announced.",
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "The Manitoba government turned it down in June 2026 over farmland, water and power.",
+   "src": [
+    "national"
+   ]
+  }
+ ]
+}

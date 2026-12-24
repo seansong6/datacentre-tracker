@@ -1,0 +1,87 @@
+const STAGES = { operating: 'Running', construction: 'Being built', proposed: 'Proposed', stopped: 'Refused' };
+const FUND = { yes: 'Confirmed', part: 'Partly shown', no: 'None found', unknown: 'Not published' };
+const CHECK = { yes: 'Yes', part: 'Partly', no: 'No', unknown: 'Not found' };
+const $ = id => document.getElementById(id);
+// All text goes in through textContent, so the data file can't inject markup.
+function el(tag, attrs = {}, ...kids) {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) k === 'class' ? n.className = v : k === 'color' ? n.style.setProperty('--c', `var(--${v})`) : n.setAttribute(k, v);
+  n.append(...kids.filter(k => k != null)); return n;
+}
+const mw = v => v == null ? '–' : v.toLocaleString('en-CA') + ' MW';
+const money = v => v == null ? '–' : v >= 1 ? `$${v}B` : `$${Math.round(v * 1000)}M`;
+const words = ['none', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+let DATA, stage = 'all';
+
+fetch('data/projects.json').then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(d => { DATA = d; start(); })
+  .catch(() => { $('problem').hidden = false; $('problem').textContent = "The project data didn't load. Open this page through a web server instead of as a file."; });
+
+function start() {
+  const all = DATA.projects, by = s => all.filter(p => p.stage === s), sum = l => l.reduce((a, p) => a + (p.mw || 0), 0);
+  $('checked').textContent = new Date(DATA.checked + 'T12:00').toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric' });
+
+  const max = Math.max(...Object.keys(STAGES).map(s => sum(by(s))));
+  for (const s of Object.keys(STAGES)) {
+    const fill = el('div', { class: 'fill', color: s }); fill.style.width = sum(by(s)) / max * 100 + '%';
+    const n = by(s).length;
+    $('stages').append(el('div', { class: 'stage' }, el('b', {}, STAGES[s]), el('div', { class: 'track' }, fill), el('div', { class: 'val' }, mw(sum(by(s))) + ' ', el('span', {}, `${n} projects`))));
+  }
+
+  const prop = by('proposed'), built = by('construction'), moved = all.filter(p => p.was && p.now.t - p.was.t > .1), dated = all.filter(p => p.was);
+  const bell = all.find(p => p.id === 'bell-sherwood'), meta = all.find(p => p.id === 'meta'), per = p => `$${(p.cost * 1000 / p.mw).toFixed(1)}M`;
+  [
+    ['Most of the power is still a plan', `The proposals here add up to ${mw(sum(prop))}, against ${mw(sum(built))} being built. Of the ${words[prop.length]} proposals, ${words[prop.filter(p => p.funding === 'yes').length]} shows confirmed financing.`],
+    ['Refusals came from approvals', `All ${words[by('stopped').length]} refused projects were turned down by a regulator, a county council or a province. Nearby homes or farmland came up each time.`],
+    [`${words[moved.length][0].toUpperCase() + words[moved.length].slice(1)} of ${words[dated.length]} dates have moved`, `${moved.map(p => p.name.replace(', phase 1', '')).join(', ').replace(/, ([^,]*)$/, ' and $1')} are later than first announced. Wonder Valley moved furthest, and it is the only one of them with no work on site.`],
+    ['Headline costs measure different things', `Bell's phase 1 works out to ${per(bell)} per MW and Meta's campus to ${per(meta)}. Bell's figure is its own spending while tenants bring computers. Meta's is its total investment.`]
+  ].forEach(([h, t]) => $('findings').append(el('li', {}, el('h3', {}, h), el('p', {}, t))));
+
+  for (const [k, v] of [['all', 'All'], ...Object.entries(STAGES)]) {
+    const b = el('button', { type: 'button', 'aria-pressed': k === 'all' }, v);
+    b.onclick = () => { stage = k; [...$('chips').children].forEach(c => c.setAttribute('aria-pressed', c === b)); list(); };
+    $('chips').append(b);
+  }
+  $('prov').append(el('option', { value: '' }, 'All'), ...[...new Set(all.map(p => p.prov))].sort().map(p => el('option', { value: p }, p)));
+  $('prov').onchange = $('sort').onchange = list;
+  list(); chart(dated);
+}
+
+function list() {
+  const order = Object.keys(STAGES), key = $('sort').value;
+  const rows = DATA.projects.filter(p => (stage === 'all' || p.stage === stage) && (!$('prov').value || p.prov === $('prov').value))
+    .sort((a, b) => key === 'stage' ? order.indexOf(a.stage) - order.indexOf(b.stage) || (b.mw || 0) - (a.mw || 0) : (b[key] ?? -1) - (a[key] ?? -1));
+  $('count').textContent = rows.length ? `${rows.length} of ${DATA.projects.length} projects. Select one for details and sources.` : 'No projects match. Try another stage or province.';
+  $('list').replaceChildren(...rows.map(row));
+}
+
+function row(p) {
+  const def = (t, d) => d ? [el('dt', {}, t), el('dd', {}, d)] : [];
+  const check = (t, v) => el('li', {}, t, el('span', { class: v }, CHECK[v]));
+  const dates = p.now ? (p.was && p.was.label !== p.now.label ? `${p.now.label}. First announced: ${p.was.label.toLowerCase().replace(/\bq(\d)/g, 'Q$1')}.` : p.now.label) : null;
+  return el('details', {},
+    el('summary', {}, el('span', { class: 'name' }, el('b', {}, p.name), el('span', {}, `${p.place}, ${p.prov}`)),
+      el('span', { class: 'st' }, el('i', { class: 'dot', color: p.stage }), STAGES[p.stage]), el('span', { class: 'r mw' }, mw(p.mw)), el('span', { class: 'r co' }, money(p.cost)), el('span', { class: 'fi' }, FUND[p.funding]), el('span', { class: 'caret' })),
+    el('div', { class: 'more' }, el('p', { class: 'why' }, p.why),
+      el('dl', {}, ...def('Owner', p.owner), ...def('Builder', p.builder), ...def('Customer', p.customer), ...def('Financing', p.fundingNote)),
+      el('div', {}, el('dl', {}, ...def('Date', dates), ...def('What the cost covers', p.costNote), ...def('What the size measures', p.mwNote)),
+        el('ul', { class: 'checks' }, check('Power secured', p.power), check('Permits in place', p.permits), check('Work on site', p.build))),
+      el('p', { class: 'sources' }, ...p.src.map(s => el('a', { href: DATA.sources[s][1], target: '_blank', rel: 'noopener' }, DATA.sources[s][0])))));
+}
+
+function chart(rows) {
+  const lo = 2026, hi = 2030, x = t => (t - lo) / (hi - lo) * 100, years = [2026, 2027, 2028, 2029];
+  const grid = () => years.map(y => { const i = el('i'); i.style.left = x(y) + '%'; return i; });
+  const plot = el('div', { class: 'plot' });
+  const slip = p => Math.round((p.now.t - p.was.t) * 12);
+  rows.sort((a, b) => slip(b) - slip(a)).forEach(p => {
+    const moved = slip(p) > 1, line = el('span', { class: 'line' }), a = el('span', { class: 'pt' }), b = el('span', { class: 'pt now' });
+    line.style.left = x(Math.min(p.was.t, p.now.t)) + '%'; line.style.width = Math.abs(x(p.now.t) - x(p.was.t)) + '%'; a.style.left = x(p.was.t) + '%'; b.style.left = x(p.now.t) + '%';
+    const note = p.now.start ? 'Finish date became a start date' : p.id === 'cal3' ? 'Due now, not confirmed open' : moved ? `About ${slip(p)} months later` : p.stage === 'operating' ? 'On time' : 'No change so far';
+    const r = el('div', { class: 'row', color: p.stage, tabindex: 0, 'aria-label': `${p.name}. First date: ${p.was.label}. Latest: ${p.now.label}. ${note}.` }, el('div', {}, el('b', {}, p.name), el('small', {}, note)), el('div', { class: 'lane' }, ...grid(), line, a, b));
+    const show = (cx, cy) => { const t = $('tip'); t.replaceChildren(el('div', {}, `First: ${p.was.label}`), el('div', {}, `Latest: ${p.now.label}`)); t.hidden = false; t.style.left = Math.min(cx + 14, innerWidth - t.offsetWidth - 10) + 'px'; t.style.top = cy + 16 + 'px'; };
+    r.onmousemove = e => show(e.clientX, e.clientY); r.onfocus = () => { const q = r.getBoundingClientRect(); show(q.left + 230, q.top + 20); }; r.onmouseleave = r.onblur = () => $('tip').hidden = true;
+    plot.append(r);
+  });
+  const axis = el('div', { class: 'lane' }, ...years.map(y => { const s = el('span', {}, String(y)); s.style.left = x(y) + '%'; return s; }));
+  plot.append(el('div', { class: 'row axis', 'aria-hidden': 'true' }, el('div'), axis)); $('chart').append(plot);
+}
