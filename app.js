@@ -1,4 +1,4 @@
-const STAGES = { operating: 'Running', construction: 'Being built', proposed: 'Proposed', stopped: 'Refused' };
+const STAGES = { operating: 'Running', construction: 'Being built', proposed: 'Proposed', stopped: 'Stopped' };
 const FUND = { yes: 'Confirmed', part: 'Partly shown', no: 'None found', unknown: 'Not published' };
 const CHECK = { yes: 'Yes', part: 'Partly', no: 'No', unknown: 'Not found' };
 const $ = id => document.getElementById(id);
@@ -8,10 +8,14 @@ function el(tag, attrs = {}, ...kids) {
   for (const [k, v] of Object.entries(attrs)) k === 'class' ? n.className = v : k === 'color' ? n.style.setProperty('--c', `var(--${v})`) : n.setAttribute(k, v);
   n.append(...kids.filter(k => k != null)); return n;
 }
-const mw = v => v == null ? '–' : v.toLocaleString('en-CA') + ' MW';
-const money = v => v == null ? '–' : v >= 1 ? `$${v}B` : `$${Math.round(v * 1000)}M`;
-const words = ['none', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
-let DATA, stage = 'all';
+const mw = v => v == null ? '–' : v.toLocaleString('en-CA', { maximumFractionDigits: 1 }) + ' MW';
+const round = v => Math.round(v).toLocaleString('en-CA') + ' MW';
+const money = v => v == null ? '–' : v >= 1 ? `$${+v.toFixed(1)}B` : `$${Math.round(v * 1000)}M`;
+const WORDS = ['none', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+const word = n => WORDS[n] ?? String(n);
+const cap = s => s[0].toUpperCase() + s.slice(1);
+const FIRST = 25;
+let DATA, stage = 'all', showAll = false;
 
 fetch('data/projects.json').then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(d => { DATA = d; start(); })
   .catch(() => { $('problem').hidden = false; $('problem').textContent = "The project data didn't load. Open this page through a web server instead of as a file."; });
@@ -23,35 +27,42 @@ function start() {
   const max = Math.max(...Object.keys(STAGES).map(s => sum(by(s))));
   for (const s of Object.keys(STAGES)) {
     const fill = el('div', { class: 'fill', color: s }); fill.style.width = sum(by(s)) / max * 100 + '%';
-    const n = by(s).length;
-    $('stages').append(el('div', { class: 'stage' }, el('b', {}, STAGES[s]), el('div', { class: 'track' }, fill), el('div', { class: 'val' }, mw(sum(by(s))) + ' ', el('span', {}, `${n} projects`))));
+    const n = by(s).length, sized = by(s).filter(p => p.mw != null).length;
+    $('stages').append(el('div', { class: 'stage' }, el('b', {}, STAGES[s]), el('div', { class: 'track' }, fill), el('div', { class: 'val' }, round(sum(by(s))) + ' ', el('span', {}, `from ${sized} of ${n} projects`))));
   }
 
-  const prop = by('proposed'), built = by('construction'), moved = all.filter(p => p.was && p.now.t - p.was.t > .1), dated = all.filter(p => p.was);
+  const prop = by('proposed'), built = by('construction'), moved = all.filter(p => p.was && p.now && p.now.t - p.was.t > .1), dated = all.filter(p => p.was && p.now);
   const bell = all.find(p => p.id === 'bell-sherwood'), meta = all.find(p => p.id === 'meta'), per = p => `$${(p.cost * 1000 / p.mw).toFixed(1)}M`;
+  const ms = built.filter(p => p.owner === 'Microsoft'), funded = prop.filter(p => p.funding === 'yes').length;
+  $('lede').textContent = `${all.length} projects and operators, from running to stopped: who is paying, what has been approved, and which dates have moved.`;
   [
-    ['Most of the power is still a plan', `The proposals here add up to ${mw(sum(prop))}, against ${mw(sum(built))} being built. Of the ${words[prop.length]} proposals, ${words[prop.filter(p => p.funding === 'yes').length]} shows confirmed financing.`],
-    ['Refusals came from approvals', `All ${words[by('stopped').length]} refused projects were turned down by a regulator, a county council or a province. Nearby homes or farmland came up each time.`],
-    [`${words[moved.length][0].toUpperCase() + words[moved.length].slice(1)} of ${words[dated.length]} dates have moved`, `${moved.map(p => p.name.replace(', phase 1', '')).join(', ').replace(/, ([^,]*)$/, ' and $1')} are later than first announced. Wonder Valley moved furthest, and it is the only one of them with no work on site.`],
+    ['Most of the power is still a plan', `Proposals here add up to ${round(sum(prop))}, about ${Math.round(sum(prop) / sum(built))} times what is being built. Of ${prop.length} proposals, ${word(funded)} ${funded === 1 ? 'shows' : 'show'} confirmed financing.`],
+    ['Big tech is building without saying how much', `Microsoft has ${word(ms.length)} sites under construction and gives a size for ${word(ms.filter(p => p.mw != null).length)} of them, so the total being built is higher than shown.`],
+    ['A signed customer comes first', "EverWind signed Anthropic to a 20-year lease and is now seeking bank and pension financing. In Cambridge, a signed tenant came before a $450M construction loan."],
+    ['Approvals stop projects', `All ${word(by('stopped').length)} stopped projects were turned down by a regulator, a council or a province. Power, water, farmland and nearby homes were the common reasons.`],
+    [`${cap(word(moved.length))} of ${word(dated.length)} dates have moved`, `${moved.map(p => p.name.replace(', phase 1', '').replace('Bell AI Fabric, ', "Bell's ")).join(', ').replace(/, ([^,]*)$/, ' and $1')} are later than first announced. Wonder Valley moved furthest, and it is the only one of them with no work on site.`],
     ['Headline costs measure different things', `Bell's phase 1 works out to ${per(bell)} per MW and Meta's campus to ${per(meta)}. Bell's figure is its own spending while tenants bring computers. Meta's is its total investment.`]
   ].forEach(([h, t]) => $('findings').append(el('li', {}, el('h3', {}, h), el('p', {}, t))));
 
   for (const [k, v] of [['all', 'All'], ...Object.entries(STAGES)]) {
     const b = el('button', { type: 'button', 'aria-pressed': k === 'all' }, v);
-    b.onclick = () => { stage = k; [...$('chips').children].forEach(c => c.setAttribute('aria-pressed', c === b)); list(); };
+    b.onclick = () => { stage = k; showAll = false; [...$('chips').children].forEach(c => c.setAttribute('aria-pressed', c === b)); list(); };
     $('chips').append(b);
   }
   $('prov').append(el('option', { value: '' }, 'All'), ...[...new Set(all.map(p => p.prov))].sort().map(p => el('option', { value: p }, p)));
-  $('prov').onchange = $('sort').onchange = list;
+  $('use').append(el('option', { value: '' }, 'All'), ...[...new Set(all.map(p => p.use))].sort().map(u => el('option', { value: u }, u)));
+  $('prov').onchange = $('sort').onchange = $('use').onchange = $('find').oninput = () => { showAll = false; list(); };
+  $('all').onclick = () => { showAll = true; list(); };
   list(); chart(dated);
 }
 
 function list() {
-  const order = Object.keys(STAGES), key = $('sort').value;
-  const rows = DATA.projects.filter(p => (stage === 'all' || p.stage === stage) && (!$('prov').value || p.prov === $('prov').value))
+  const order = ['construction', 'operating', 'proposed', 'stopped'], key = $('sort').value;
+  const rows = DATA.projects.filter(p => (stage === 'all' || p.stage === stage) && (!$('prov').value || p.prov === $('prov').value) && (!$('use').value || p.use === $('use').value) && [p.name, p.owner, p.place, p.customer, p.builder].join(' ').toLowerCase().includes($('find').value.trim().toLowerCase()))
     .sort((a, b) => key === 'stage' ? order.indexOf(a.stage) - order.indexOf(b.stage) || (b.mw || 0) - (a.mw || 0) : (b[key] ?? -1) - (a[key] ?? -1));
-  $('count').textContent = rows.length ? `${rows.length} of ${DATA.projects.length} projects. Select one for details and sources.` : 'No projects match. Try another stage or province.';
-  $('list').replaceChildren(...rows.map(row));
+  $('count').textContent = rows.length ? `${rows.length} of ${DATA.projects.length} projects. Select one for details and sources.` : 'No projects match. Try a different search or filter.';
+  $('list').replaceChildren(...(showAll ? rows : rows.slice(0, FIRST)).map(row));
+  $('all').hidden = showAll || rows.length <= FIRST; $('all').textContent = `Show all ${rows.length}`;
 }
 
 function row(p) {
@@ -62,7 +73,7 @@ function row(p) {
     el('summary', {}, el('span', { class: 'name' }, el('b', {}, p.name), el('span', {}, `${p.place}, ${p.prov}`)),
       el('span', { class: 'st' }, el('i', { class: 'dot', color: p.stage }), STAGES[p.stage]), el('span', { class: 'r mw' }, mw(p.mw)), el('span', { class: 'r co' }, money(p.cost)), el('span', { class: 'fi' }, FUND[p.funding]), el('span', { class: 'caret' })),
     el('div', { class: 'more' }, el('p', { class: 'why' }, p.why),
-      el('dl', {}, ...def('Owner', p.owner), ...def('Builder', p.builder), ...def('Customer', p.customer), ...def('Financing', p.fundingNote)),
+      el('dl', {}, ...def('Owner', p.owner), ...def('Type', p.use), ...def('Builder', p.builder), ...def('Customer', p.customer), ...def('Financing', p.fundingNote)),
       el('div', {}, el('dl', {}, ...def('Date', dates), ...def('What the cost covers', p.costNote), ...def('What the size measures', p.mwNote)),
         el('ul', { class: 'checks' }, check('Power secured', p.power), check('Permits in place', p.permits), check('Work on site', p.build))),
       el('p', { class: 'sources' }, ...p.src.map(s => el('a', { href: DATA.sources[s][1], target: '_blank', rel: 'noopener' }, DATA.sources[s][0])))));

@@ -19,7 +19,7 @@
 <main id="top" class="wrap">
   <header class="intro">
     <h1>Which Canadian data centres are really getting built?</h1>
-    <p class="lede">Twenty projects, from running to refused: who is paying, what has been approved, and which dates have moved.</p>
+    <p class="lede" id="lede">Who is paying, what has been approved, and which dates have moved.</p>
   </header>
   <p id="problem" role="alert" hidden></p>
   <section aria-labelledby="h-stage">
@@ -34,12 +34,15 @@
     <h2 id="h-proj">Projects</h2>
     <div class="filters">
       <div class="chips" id="chips" role="group" aria-label="Stage"></div>
+      <label>Find <input id="find" type="search" placeholder="Company or place"></label>
+      <label>Type <select id="use"></select></label>
       <label>Province <select id="prov"></select></label>
       <label>Sort by <select id="sort"><option value="stage">Stage</option><option value="mw">Size</option><option value="cost">Cost</option></select></label>
     </div>
     <p class="quiet" id="count" aria-live="polite"></p>
     <div class="head" aria-hidden="true"><span>Project</span><span>Stage</span><span class="r">Size</span><span class="r">Cost</span><span>Financing</span><span></span></div>
     <div id="list"></div>
+    <button type="button" class="pill" id="all" hidden></button>
   </section>
   <section id="schedule" aria-labelledby="h-sched">
     <h2 id="h-sched">First date and latest date</h2>
@@ -49,12 +52,13 @@
   <section id="method" aria-labelledby="h-method">
     <h2 id="h-method">Method and limits</h2>
     <ul class="method">
-      <li><b>This is a selection.</b> It covers twenty projects with enough public information to check. Alberta alone has dozens more, and Microsoft, Amazon, TELUS and others are missing here.</li>
-      <li><b>Stages.</b> Being built means a company, a government or the press reports work on site. An announcement alone counts as proposed. Running sites are assumed to have their power and permits. Refused includes projects whose power plant or land plan was turned down.</li>
+      <li><b>What is included.</b> Cloud companies, AI sites, large shared data centres and crypto mines in the public record. Small server rooms and many older sites are missing, so this is not a full count of the running ones. Some rows group several sites by one operator.</li>
+      <li><b>Stages.</b> Being built means a company, a government or the press reports work on site. An announcement alone counts as proposed. Running sites are assumed to have their power and permits. Stopped includes projects whose power, land plan or application was turned down.</li>
       <li><b>Sizes aren't identical measures.</b> Some companies publish computing load and others publish total power. Each project says which.</li>
+      <li><b>Many sizes are missing.</b> Microsoft, Amazon, Google and others don't publish them, so the totals count only projects that do.</li>
       <li><b>Costs aren't added up</b> because some cover a building and others include power plants or computers. All are in Canadian dollars as reported.</li>
       <li><b>Financing not found doesn't mean there is none.</b> Private companies often don't publish it.</li>
-      <li><b>Some facts come from other trackers and trade press</b> where no company or government document was found. Links are under each project.</li>
+      <li><b>Some facts come from other trackers and trade press</b> where no company or government document was found. Links are under each project. York Street Power's <a href="https://www.yorkstreetpower.com/">Canadian project index</a> was the starting point for many of them.</li>
     </ul>
     <p class="quiet">Checked <span id="checked"></span>. <a href="data/projects.json">Download the data</a>.</p>
   </section>

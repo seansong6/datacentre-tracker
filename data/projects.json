@@ -148,6 +148,338 @@
   "bell-tenants": [
    "DMC Education: who pays for what at Bell's site",
    "https://dmc-education.com/2026/08/13/top-50-data-centre-construction-projects-in-canada-2026-cost-capacity-clients-contractors/"
+  ],
+  "ysp": [
+   "York Street Power: Canadian project index",
+   "https://www.yorkstreetpower.com/"
+  ],
+  "aeso": [
+   "Alberta grid operator: connection list, Dec 2026",
+   "https://www.aeso.ca/assets/Uploads/project-reporting/December-2026-Project-List.xlsx"
+  ],
+  "ms19": [
+   "Invest Ontario: Microsoft in York Region",
+   "https://yorklink.ca/2026/04/08/invest-ontario-welcomes-microsofts-ai-infrastructure-expansion-in-ontario-supporting-1250-jobs-two-new-data-centres-in-york-region/"
+  ],
+  "msv": [
+   "Microsoft: Vaughan update",
+   "https://local.microsoft.com/blog/vaughan-construction-update/"
+  ],
+  "mse": [
+   "Microsoft: Etobicoke update",
+   "https://local.microsoft.com/blog/etobicoke-construction-update/"
+  ],
+  "msd": [
+   "Microsoft: Donnacona update",
+   "https://local.microsoft.com/blog/donnacona-datacentre-construction-update/"
+  ],
+  "msl": [
+   "Microsoft: L'Ancienne-Lorette update",
+   "https://local.microsoft.com/blog/lancienne-lorette-datacentre-construction-update/"
+  ],
+  "msc": [
+   "Microsoft: Lévis update",
+   "https://local.microsoft.com/blog/levis-datacenter-project-updates/"
+  ],
+  "msq": [
+   "Microsoft: Quebec investment, 2023",
+   "https://news.microsoft.com/en-ca/2023/11/22/microsoft-expands-digital-footprint-in-quebec-with-usd500-million-investment-in-infrastructure-and-skilling-initiatives/"
+  ],
+  "azure": [
+   "Microsoft: Azure regions",
+   "https://learn.microsoft.com/en-us/azure/reliability/regions-list"
+  ],
+  "awsc": [
+   "Amazon: Calgary region opens",
+   "https://www.aboutamazon.ca/news/aws/investing-in-canadian-innovation-new-aws-canada-west-calgary-region-now-open"
+  ],
+  "awsm": [
+   "Amazon: Canada Central opens, 2016",
+   "https://aws.amazon.com/blogs/aws/now-open-aws-canada-central-region/"
+  ],
+  "goog": [
+   "Google: Beauharnois plan, 2021",
+   "https://blog.google/intl/en-ca/company-news/inside-google/googles-ongoing-commitment-to-quebec/"
+  ],
+  "googn": [
+   "Canadian Press: Google still waiting for power",
+   "https://ca.finance.yahoo.com/news/analyst-google-says-hydro-qu-155628664.html"
+  ],
+  "gcp": [
+   "Google Cloud locations",
+   "https://cloud.google.com/about/locations"
+  ],
+  "orc": [
+   "Oracle cloud regions",
+   "https://www.oracle.com/cloud/public-cloud-regions/"
+  ],
+  "eqt": [
+   "Equinix: Toronto sites",
+   "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/toronto-data-centers"
+  ],
+  "eqb": [
+   "Equinix: buys 13 Bell sites, 2020",
+   "https://www.prnewswire.com/news-releases/equinix-completes-us780-million-acquisition-of-13-bell-data-centers-in-canada-301143564.html"
+  ],
+  "dlr": [
+   "Digital Realty: Toronto sites",
+   "https://www.digitalrealty.com/data-centers/americas/toronto"
+  ],
+  "ew": [
+   "EverWind release, Oct 2026",
+   "https://everwindfuels.com/2026/10/everwind-announces-10-billion-investment-in-point-tupper-data-centre-campus-and-renewable-energy-portfolio-across-nova-scotia/"
+  ],
+  "ewb": [
+   "BNN Bloomberg: 20-year lease and financing plans",
+   "https://www.bnnbloomberg.ca/business/company-news/2026/10/16/everwind-says-10b-ai-data-centre-proposal-largest-private-investment-in-ns-history/"
+  ],
+  "algoma": [
+   "CTV: 400 MW plan in the Sault",
+   "https://www.ctvnews.ca/northern-ontario/article/plan-would-see-400mw-ai-data-centre-built-in-the-sault/"
+  ],
+  "burl": [
+   "City of Burlington: 3110 South Service Rd.",
+   "https://www.burlington.ca/en/news/current-development-projects/3110_South_Service_Rd.aspx"
+  ],
+  "buzz72": [
+   "HIVE: buys 7.2 MW Toronto site",
+   "https://www.hivedigitaltechnologies.com/news/buzz-hpc-closes-acquisition-of-72-mw-toronto-site-to-build-data-centre-for-sovereign-ai-infrastructure/"
+  ],
+  "comp": [
+   "Compass: Toronto campus",
+   "https://www.compassdatacenters.com/news/compass-datacenters-acquires-new-toronto-campus/"
+  ],
+  "55h": [
+   "55H: Brampton expansion",
+   "https://www.prnewswire.com/news-releases/ontario-based-55h-announces-data-center-capacity-expansion-302393471.html"
+  ],
+  "stack1": [
+   "STACK: first 8 MW open, 2023",
+   "https://markets.financialcontent.com/streetinsider/article/gnwcq-2023-9-18-stack-infrastructure-delivers-first-phase-of-its-56mw-flagship-toronto-campus"
+  ],
+  "stack2": [
+   "blogTO: opposition to 56 MW campus",
+   "https://www.blogto.com/city/2026/07/toronto-residents-push-back-proposed-ai-centre/"
+  ],
+  "prol": [
+   "City of Mississauga: pause approved",
+   "https://www.mississauga.ca/city-of-mississauga-news/news/mississauga-approves-temporary-pause-for-large-scale-data-centre-development/"
+  ],
+  "prol2": [
+   "CP24: pause appealed",
+   "https://www.cp24.com/local/peel/2026/11/17/mississauga-data-centre-moratorium-challenged-by-us-real-estate-giant-toronto-firm/"
+  ],
+  "steel": [
+   "The Public Record: Steelport hearing",
+   "https://thepublicrecord.ca/2026/10/olt-grants-full-party-status-to-citizens-group-in-steelport-ai-data-centre-land-severance/"
+  ],
+  "north": [
+   "EDKraft: Canadian AI projects, Oct 2026",
+   "https://edkraft.ca/resources/sovereign-ai-compute-canada-2026"
+  ],
+  "cx8": [
+   "La Caisse: $240M loan for MTL8",
+   "https://www.lacaisse.com/en/node/13081"
+  ],
+  "cx9": [
+   "Cologix: MTL9",
+   "https://cologix.com/data-centers/montreal/mtl9/"
+  ],
+  "mtl2": [
+   "eStruxture: MTL-2",
+   "https://www.estruxture.com/data-centers/montreal/mtl-2"
+  ],
+  "ovh": [
+   "OVHcloud: ten years in Canada",
+   "https://corporate.ovhcloud.com/en/newsroom/news/ovhcloud-10-year-anniversary-canada/"
+  ],
+  "vqc6": [
+   "DCD: Vantage finishes Montreal building",
+   "https://www.datacenterdynamics.com/en/news/vantage-completes-latest-data-center-in-montr%C3%A9al-canada"
+  ],
+  "keel": [
+   "Keel (formerly Bitfarms): SEC filing, Apr 2026",
+   "https://www.sec.gov/Archives/edgar/data/1812477/000121390026038080/ea028450001ex99-1.htm"
+  ],
+  "keel2": [
+   "Keel: Sherbrooke AI project",
+   "https://investor.bitfarms.com/news-releases/news-release-details/keel-infrastructure-advances-sherbrooke-quebec-data-center"
+  ],
+  "keel3": [
+   "Keel: Q3 2026 report",
+   "https://ir.keelinfra.com/static-files/2d37d8a8-27cc-44a2-a901-0b7b087fa92d"
+  ],
+  "hive10k": [
+   "HIVE: annual report, 2026",
+   "https://www.sec.gov/Archives/edgar/data/1720424/000106299326002973/form10k.htm"
+  ],
+  "sato": [
+   "DCD: SATO signs Datum",
+   "https://www.datacenterdynamics.com/en/news/cryptominer-sato-technologies-secures-neocloud-datum-as-customer-for-canadian-data-center/"
+  ],
+  "trim": [
+   "TELUS: Rimouski opens",
+   "https://www.telus.com/en/about/news-and-events/media-releases/telus-opens-canadas-first-fully-sovereign-ai-factory"
+  ],
+  "gat": [
+   "Radio-Canada: Gatineau project lacks power",
+   "https://ici.radio-canada.ca/nouvelle/2172739/centre-donne-electricite-hydro-quebec-gatineau"
+  ],
+  "groq": [
+   "Bell: AI Fabric launch, May 2025",
+   "https://www.newswire.ca/news-releases/bell-canada-increases-sovereign-ai-capacity-with-bell-ai-fabric-875549746.html"
+  ],
+  "mer": [
+   "HIVE: Merritt contract for Cohere",
+   "https://www.hivedigitaltechnologies.com/news/hives-buzz-hpc-closes-usd-220-million-sovereign-ai-gpu-contract-with-bell-ai-fabric-for-cohere-inc/"
+  ],
+  "irpg": [
+   "IREN: Prince George",
+   "https://www.iren.com/data-centers/prince-george"
+  ],
+  "ir10k": [
+   "IREN: annual report, 2026",
+   "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm"
+  ],
+  "dmg": [
+   "DMG: 50 MW letter of intent",
+   "https://www.bnnbloomberg.ca/press-releases/2026/06/01/dmg-blockchain-solutions-inc-announces-50-megawatt-ai-data-center-letter-of-intent/"
+  ],
+  "telw": [
+   "Daily Hive: TELUS leaves Vancouver sites",
+   "https://dailyhive.com/vancouver/telus-westbank-vancouver-ai-data-centre-partnership-changes"
+  ],
+  "teln": [
+   "DataCentre.ca: TELUS plan, May 2026",
+   "https://datacentre.ca/2026/05/11/telus-major-bc-ai-data-centre-cluster/"
+  ],
+  "telk": [
+   "iPhone in Canada: TELUS update, Dec 2026",
+   "https://www.iphoneincanada.ca/2026/12/03/nvidia-telus-ai-success-story-data-centres/"
+  ],
+  "ross": [
+   "Global: Rosser site planned for 14 MW",
+   "https://globalnews.ca/news/12175993/rosser-bell-data-centre-14-megawatts/"
+  ],
+  "moose": [
+   "CTV: Moose Jaw application scrapped",
+   "https://www.ctvnews.ca/regina/article/ai-data-centres-application-in-moose-jaw-scrapped-documents-show/"
+  ],
+  "moose2": [
+   "Moose Jaw Today: province denies power",
+   "https://www.moosejawtoday.com/local-news/proposed-moose-jaw-ai-data-centre-stalls-after-province-denies-power-request-12573774"
+  ],
+  "pen": [
+   "rdnewsnow: county rejects Penhold site",
+   "https://rdnewsnow.com/2026/12/02/red-deer-county-council-rejects-proposed-data-centre/"
+  ],
+  "cross": [
+   "Global: second Saint John proposal",
+   "https://globalnews.ca/news/12088310/saint-john-lorneville-second-data-centre-proposal/"
+  ],
+  "gen": [
+   "Capital Power: Genesee update",
+   "https://www.capitalpower.com/wp-content/uploads/2025/12/Capital-Power-Genesee-Generating-Station-Newsletter-Winter-2025.pdf"
+  ],
+  "wild": [
+   "Wild Rose Power Hub",
+   "https://www.wildrosepowerhub.com/"
+  ],
+  "mal": [
+   "Daily Hive: Malachite One",
+   "https://dailyhive.com/edmonton/data-centre-crown-land-west-central-alberta"
+  ],
+  "res": [
+   "Nexilon: ResiliON",
+   "https://www.nexilonpower.com/projects/resilion-energy-campus"
+  ],
+  "rim": [
+   "Nexilon: Rimbey",
+   "https://www.nexilonpower.com/projects/rimbey-energy-campus"
+  ],
+  "gold": [
+   "Diode: Goldfinch rezoned",
+   "https://www.diodeventures.com/insights/goldfinch-technology-park-reaches-land-use-milestone-in-wheatland-county"
+  ],
+  "trav": [
+   "CTV: court to review Travers rezoning",
+   "https://www.ctvnews.ca/calgary/article/judicial-review-awarded-regarding-rezoning-for-proposed-ai-data-centre/"
+  ],
+  "ches": [
+   "Alberta Major Projects: Chestermere",
+   "https://majorprojects.alberta.ca/details/Beacon-Chestermere-AI-Data-Center-Hub/12113"
+  ],
+  "tne": [
+   "Alberta Major Projects: TNE and Data District",
+   "https://majorprojects.alberta.ca/details/Technologies-New-Energy-Data-District-Data-Centres-Phase-1/11969"
+  ],
+  "strat": [
+   "StratGrid: 240 MW plan",
+   "https://finviz.com/news/426301/jetai-backed-stratgrid-outlines-cooling-and-water-management-plans-for-240-mw-alberta-data-centre-project"
+  ],
+  "nf": [
+   "XM105: Teton projects",
+   "https://xm105fm.com/2026/07/14/power-generation-facilities-planned-for-swan-hills-and-fox-creek-regions/"
+  ],
+  "bb": [
+   "Teton Digital: projects",
+   "https://www.tetondigital.io/projects"
+  ],
+  "mih": [
+   "Impact Assessment Agency: Mihta Askiy",
+   "https://iaac-aeic.gc.ca/050/evaluations/proj/90036"
+  ],
+  "amp": [
+   "Vulcan County: AmpBase application",
+   "https://www.vulcancounty.ab.ca/document/6915/"
+  ],
+  "cap": [
+   "Shootin' the Breeze: Captus plan",
+   "https://shootinthebreeze.ca/captus-generation-ai-data-centre-pincher-creek/"
+  ],
+  "hav": [
+   "rdnewsnow: work near Red Deer",
+   "https://rdnewsnow.com/2026/01/26/construction-accelerates-at-ai-data-centre-near-red-deer/"
+  ],
+  "bitr": [
+   "Nocera: BitRock stake",
+   "https://finviz.com/news/426167/nocera-signs-binding-letter-of-intent-to-invest-22-million-for-an-approximately-44-stake-in-bitrock-a-self-powered-ai-data-center-developer-in-alberta"
+  ],
+  "cru": [
+   "DCD: Crusoe and Kalina",
+   "https://www.datacenterdynamics.com/en/news/crusoe-kalina-partner-to-develop-natural-gas-powered-ai-data-centers-in-alberta-canada/"
+  ],
+  "cliv": [
+   "Lacombe County: Clive proposal",
+   "https://www.lacombecounty.com/ArmadaNowlitDC"
+  ],
+  "walt": [
+   "Daily Hive: northeast Edmonton",
+   "https://dailyhive.com/edmonton/data-centre-proposed-northeast-edmonton"
+  ],
+  "cult": [
+   "Culture Alberta: Alberta tracker",
+   "https://www.culturealberta.com/tools/alberta-data-centres"
+  ],
+  "hut": [
+   "Hut 8: quarterly report, Aug 2026",
+   "https://www.sec.gov/Archives/edgar/data/1964789/000110465926090025/hut-20260630x10q.htm"
+  ],
+  "gs": [
+   "BetaKit: Goldman Sachs buys QScale",
+   "https://betakit.com/goldman-sachs-to-acquire-canadian-data-centre-platform-qscale/"
+  ],
+  "metacp": [
+   "Capital Power: supply deal with Meta",
+   "https://www.capitalpower.com/media/media_releases/capital-power-enters-long-term-energy-supply-agreement-with-meta-in-alberta/"
+  ],
+  "bitq2": [
+   "Bitdeer: Q2 2026 results",
+   "https://www.sec.gov/Archives/edgar/data/1899123/000121390026086938/ea030131301ex99-1.htm"
+  ],
+  "gdc": [
+   "Global Data Centers: Canada list",
+   "https://globaldatacenters.net/data-centers/canada/"
   ]
  },
  "projects": [
@@ -181,7 +513,8 @@
    "src": [
     "yondr-ground",
     "yondr-power"
-   ]
+   ],
+   "use": "Colocation"
   },
   {
    "id": "cambridge",
@@ -211,12 +544,13 @@
     "cpp",
     "cambridge",
     "cambridge-mw"
-   ]
+   ],
+   "use": "AI"
   },
   {
    "id": "qscale-a",
    "name": "QScale Q01, Building A",
-   "owner": "QScale",
+   "owner": "QScale (Goldman Sachs since 2026)",
    "place": "Lévis",
    "prov": "QC",
    "stage": "operating",
@@ -240,7 +574,8 @@
    "src": [
     "qscale-a",
     "qscale-loan"
-   ]
+   ],
+   "use": "Colocation"
   },
   {
    "id": "bell-sherwood",
@@ -274,7 +609,8 @@
     "bell-bird",
     "bell-nov",
     "bell-tenants"
-   ]
+   ],
+   "use": "AI"
   },
   {
    "id": "meta",
@@ -296,16 +632,18 @@
    "builder": "Clark Builders and PCL Construction (joint venture)",
    "was": null,
    "now": {
-    "t": 2029.99,
-    "label": "Full construction through 2029"
+    "t": 2028.5,
+    "label": "Online from 2028, with construction through 2029"
    },
-   "why": "970 MW of grid power is allocated, but the operator's list shows only 60 MW arriving in 2027 and 910 MW in 2030. The development permit is under appeal.",
+   "why": "970 MW of grid power is allocated, but only 60 MW is listed for 2027. The rest is dated 2030, so other supply has to cover the gap. The development permit is under appeal.",
    "src": [
     "meta",
     "meta-reg",
     "clark",
-    "alberta"
-   ]
+    "alberta",
+    "metacp"
+   ],
+   "use": "AI"
   },
   {
    "id": "cal3",
@@ -339,12 +677,13 @@
     "cal3-26",
     "cal3-page",
     "alberta"
-   ]
+   ],
+   "use": "Colocation"
   },
   {
    "id": "qscale-b",
    "name": "QScale Q01, Building B",
-   "owner": "QScale",
+   "owner": "QScale (Goldman Sachs since 2026)",
    "place": "Lévis",
    "prov": "QC",
    "stage": "construction",
@@ -367,12 +706,14 @@
    "why": "Under way since 2026. No earlier date was found to compare with.",
    "src": [
     "qscale-b",
-    "qscale-a"
-   ]
+    "qscale-a",
+    "gs"
+   ],
+   "use": "Colocation"
   },
   {
    "id": "vantage",
-   "name": "Vantage QC24",
+   "name": "Vantage QC24 (fourth building)",
    "owner": "Vantage Data Centers",
    "place": "Quebec City",
    "prov": "QC",
@@ -400,11 +741,12 @@
    "src": [
     "vantage",
     "qscale-a"
-   ]
+   ],
+   "use": "Colocation"
   },
   {
    "id": "kamloops",
-   "name": "Bell AI Fabric, Kamloops (TRU)",
+   "name": "Bell AI Fabric, Kamloops TRU",
    "owner": "Bell Canada",
    "place": "Kamloops",
    "prov": "BC",
@@ -433,7 +775,8 @@
     "kam-25",
     "kam-mw",
     "kam-26"
-   ]
+   ],
+   "use": "AI"
   },
   {
    "id": "bitdeer",
@@ -464,8 +807,10 @@
    "why": "Moved two quarters in the August 2026 results. Crypto rather than AI, but it competes for the same power and builders.",
    "src": [
     "alberta",
-    "dcintel"
-   ]
+    "dcintel",
+    "bitq2"
+   ],
+   "use": "Crypto"
   },
   {
    "id": "bell-expansion",
@@ -490,18 +835,20 @@
    "why": "The $50B in the headlines is mostly this plan. The part being built is $1.7B.",
    "src": [
     "bell-sept",
-    "national"
-   ]
+    "national",
+    "bell-nov"
+   ],
+   "use": "AI"
   },
   {
    "id": "keephills",
-   "name": "Keephills",
+   "name": "Boreal Technology Hub (Keephills)",
    "owner": "TransAlta, CPP Investments, Brookfield",
    "place": "West of Edmonton",
    "prov": "AB",
    "stage": "proposed",
    "mw": 230,
-   "mwNote": "First stage. Up to 1,000 MW discussed.",
+   "mwNote": "First stage. Up to 1,600 MW discussed.",
    "cost": 5,
    "costNote": "Developer's projection for phase 1, over $5B",
    "funding": "no",
@@ -518,7 +865,8 @@
     "keep-mou",
     "keep-watch",
     "alberta"
-   ]
+   ],
+   "use": "AI"
   },
   {
    "id": "heartland",
@@ -545,7 +893,8 @@
     "beacon-h",
     "alberta",
     "dcintel"
-   ]
+   ],
+   "use": "AI"
   },
   {
    "id": "indus",
@@ -571,7 +920,8 @@
    "src": [
     "alberta",
     "dcintel"
-   ]
+   ],
+   "use": "AI"
   },
   {
    "id": "wonder",
@@ -600,12 +950,13 @@
     "label": "Hopes to start in 2029",
     "start": true
    },
-   "why": "The old date was for finishing and the new one is for starting, so the real delay is longer than the line. Three court challenges are open.",
+   "why": "The old date was for finishing and the new one is for starting, so the real delay is longer than the line. The company also says power plant work could begin in 2027 if approved. Three court challenges are open.",
    "src": [
     "wv-cbc",
     "wv-watch",
     "alberta"
-   ]
+   ],
+   "use": "AI"
   },
   {
    "id": "buzz",
@@ -633,7 +984,8 @@
    "why": "A tight date: announced in May 2026 to open within about 18 months, and no construction start was found.",
    "src": [
     "hive"
-   ]
+   ],
+   "use": "AI"
   },
   {
    "id": "saintjohn",
@@ -658,12 +1010,13 @@
     "t": 2028.5,
     "label": "Operating in 2028"
    },
-   "why": "Ottawa decided in December 2026 not to run a federal assessment. Provincial review and local opposition continue.",
+   "why": "Ottawa decided in December 2026 not to run a federal assessment. Provincial review and local opposition continue. New Brunswick now requires provincial approval for every data centre.",
    "src": [
     "sj-cbc",
     "sj-cost",
     "sj-fed"
-   ]
+   ],
+   "use": "AI"
   },
   {
    "id": "olds",
@@ -689,7 +1042,8 @@
    "src": [
     "olds-cbc",
     "olds-watch"
-   ]
+   ],
+   "use": "AI"
   },
   {
    "id": "kineticor",
@@ -714,7 +1068,8 @@
    "why": "County council voted 6 to 1 against the land plan in September 2025, mainly over its location and the effect on farmers.",
    "src": [
     "alberta"
-   ]
+   ],
+   "use": "AI"
   },
   {
    "id": "jetai",
@@ -739,6 +1094,2451 @@
    "why": "The Manitoba government turned it down in June 2026 over farmland, water and power.",
    "src": [
     "national"
+   ],
+   "use": "AI"
+  },
+  {
+   "id": "ms-vaughan",
+   "name": "Microsoft Vaughan",
+   "owner": "Microsoft",
+   "place": "Vaughan",
+   "prov": "ON",
+   "stage": "construction",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Part of Microsoft's $19B Canadian commitment for 2023 to 2027. No figure for this site.",
+   "funding": "yes",
+   "fundingNote": "Microsoft's own investment.",
+   "customer": "Microsoft's own cloud.",
+   "power": "unknown",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2028.1,
+    "label": "First building ready early 2028"
+   },
+   "why": "The first building was finished in July 2026, but equipment work and testing run to early 2028. A second phase is expected to start in mid-2027.",
+   "src": [
+    "msv",
+    "ms19"
+   ]
+  },
+  {
+   "id": "ms-markham",
+   "name": "Microsoft Markham",
+   "owner": "Microsoft",
+   "place": "Markham",
+   "prov": "ON",
+   "stage": "construction",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Part of Microsoft's $19B Canadian commitment for 2023 to 2027. No figure for this site.",
+   "funding": "yes",
+   "fundingNote": "Microsoft's own investment.",
+   "customer": "Microsoft's own cloud.",
+   "power": "unknown",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Listed as under construction by Ontario's investment agency in April 2026. Microsoft described work as starting in late 2026.",
+   "src": [
+    "ms19",
+    "ysp"
+   ]
+  },
+  {
+   "id": "ms-etobicoke",
+   "name": "Microsoft Etobicoke",
+   "owner": "Microsoft",
+   "place": "Toronto",
+   "prov": "ON",
+   "stage": "construction",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Part of Microsoft's $19B Canadian commitment for 2023 to 2027. No figure for this site.",
+   "funding": "yes",
+   "fundingNote": "Microsoft's own investment.",
+   "customer": "Microsoft's own cloud.",
+   "power": "unknown",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2027.8,
+    "label": "Equipment work through fall 2027"
+   },
+   "why": "Built on a former Lowe's store site. The building was due in fall 2026, with equipment work through fall 2027.",
+   "src": [
+    "mse",
+    "ms19"
+   ]
+  },
+  {
+   "id": "ms-donnacona",
+   "name": "Microsoft Donnacona",
+   "owner": "Microsoft",
+   "place": "Donnacona",
+   "prov": "QC",
+   "stage": "construction",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Part of a US$500M Quebec investment announced in 2023. No figure for this site.",
+   "funding": "yes",
+   "fundingNote": "Microsoft's own investment.",
+   "customer": "Microsoft's own cloud.",
+   "power": "unknown",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "The building was finished in November 2025. The substation was still to come in the second half of 2026.",
+   "src": [
+    "msd",
+    "msq"
+   ]
+  },
+  {
+   "id": "ms-lorette",
+   "name": "Microsoft L'Ancienne-Lorette",
+   "owner": "Microsoft",
+   "place": "L'Ancienne-Lorette",
+   "prov": "QC",
+   "stage": "construction",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Part of a US$500M Quebec investment announced in 2023. No figure for this site.",
+   "funding": "yes",
+   "fundingNote": "Microsoft's own investment.",
+   "customer": "Microsoft's own cloud.",
+   "power": "unknown",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2027.15,
+    "label": "Construction finished early 2027"
+   },
+   "why": "Started in June 2024. Construction is expected to finish in early 2027, with no opening date given.",
+   "src": [
+    "msl",
+    "msq"
+   ]
+  },
+  {
+   "id": "ms-levis",
+   "name": "Microsoft Lévis",
+   "owner": "Microsoft",
+   "place": "Lévis",
+   "prov": "QC",
+   "stage": "construction",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Part of a US$500M Quebec investment announced in 2023. No figure for this site.",
+   "funding": "yes",
+   "fundingNote": "Microsoft's own investment.",
+   "customer": "Microsoft's own cloud.",
+   "power": "unknown",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Started in April 2024 on a former golf course. No opening date given.",
+   "src": [
+    "msc",
+    "msq"
+   ]
+  },
+  {
+   "id": "ms-augustin",
+   "name": "Microsoft Saint-Augustin",
+   "owner": "Microsoft",
+   "place": "Saint-Augustin-de-Desmaures",
+   "prov": "QC",
+   "stage": "proposed",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Part of a US$500M Quebec investment announced in 2023. No figure for this site.",
+   "funding": "unknown",
+   "fundingNote": "Microsoft announced the wider program. Nothing specific to this site was found.",
+   "customer": "Microsoft's own cloud.",
+   "power": "unknown",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Named in the 2023 plan with three other Quebec sites. No construction update was found.",
+   "src": [
+    "msq"
+   ]
+  },
+  {
+   "id": "azure",
+   "name": "Microsoft Azure regions",
+   "owner": "Microsoft",
+   "place": "Toronto and Quebec City",
+   "prov": "ON",
+   "stage": "operating",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": "Microsoft's own cloud.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Two running cloud regions, Canada Central and Canada East. Microsoft does not publish their size.",
+   "src": [
+    "azure"
+   ]
+  },
+  {
+   "id": "aws-mtl",
+   "name": "Amazon AWS Canada Central",
+   "owner": "Amazon",
+   "place": "Montreal area",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "$2.57B invested from 2016 to 2021",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": "Amazon's own cloud.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Running since December 2016. Amazon plans up to $24.8B by 2037 across Montreal and Calgary.",
+   "src": [
+    "awsm",
+    "awsc"
+   ]
+  },
+  {
+   "id": "aws-cal",
+   "name": "Amazon AWS Canada West",
+   "owner": "Amazon",
+   "place": "Calgary area",
+   "prov": "AB",
+   "stage": "operating",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Up to $4.3B by 2037, part of Amazon's $24.8B plan",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": "Amazon's own cloud.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Running since December 2023. Amazon does not publish its sites or size.",
+   "src": [
+    "awsc",
+    "ysp"
+   ]
+  },
+  {
+   "id": "google-b",
+   "name": "Google Beauharnois",
+   "owner": "Google",
+   "place": "Beauharnois",
+   "prov": "QC",
+   "stage": "proposed",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": 0.735,
+   "costNote": "Google's 2021 estimate for the first investment",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": "Google itself.",
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Announced in 2021 and still not started. Google owns the land but has no power for it, and is fighting a proposed rate of about 13 cents per kWh.",
+   "src": [
+    "goog",
+    "googn"
+   ]
+  },
+  {
+   "id": "google-c",
+   "name": "Google Cloud regions",
+   "owner": "Google",
+   "place": "Montreal and Toronto",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": "Google's own cloud.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Two running cloud regions. Google does not publish their size.",
+   "src": [
+    "gcp"
+   ]
+  },
+  {
+   "id": "oracle",
+   "name": "Oracle Cloud regions",
+   "owner": "Oracle",
+   "place": "Toronto and Montreal",
+   "prov": "ON",
+   "stage": "operating",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": "Oracle's own cloud.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Two running cloud regions. Oracle does not publish their size.",
+   "src": [
+    "orc"
+   ]
+  },
+  {
+   "id": "everwind",
+   "name": "EverWind Point Tupper, phase 1",
+   "owner": "EverWind",
+   "place": "Cape Breton",
+   "prov": "NS",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 95,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "The $8B+ campus figure covers both phases.",
+   "funding": "part",
+   "fundingNote": "EverWind plans to use its own capital and to seek bank and pension financing now that a lease is signed.",
+   "customer": "Anthropic, on a 20-year lease.",
+   "power": "part",
+   "permits": "part",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2027.9,
+    "label": "Late 2027"
+   },
+   "why": "The strongest customer of any proposal here. Grid studies and approvals are still under way, and power is expected to be interruptible.",
+   "src": [
+    "ew",
+    "ewb",
+    "ysp"
+   ]
+  },
+  {
+   "id": "everwind-2",
+   "name": "EverWind Point Tupper, expansion",
+   "owner": "EverWind",
+   "place": "Cape Breton",
+   "prov": "NS",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 325,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "The $8B+ campus figure covers both phases.",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": "None announced for this phase.",
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2028.5,
+    "label": "2028"
+   },
+   "why": "Would bring the campus to 420 MW. It cannot connect until grid studies and approvals are done.",
+   "src": [
+    "ew",
+    "ysp"
+   ]
+  },
+  {
+   "id": "telus-rim",
+   "name": "TELUS AI Factory, Rimouski",
+   "owner": "TELUS",
+   "place": "Rimouski",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "AI",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Opened in September 2025 and reported sold out by May 2026.",
+   "src": [
+    "trim",
+    "north"
+   ]
+  },
+  {
+   "id": "telus-kam",
+   "name": "TELUS AI Factory, Kamloops",
+   "owner": "TELUS",
+   "place": "Kamloops",
+   "prov": "BC",
+   "stage": "construction",
+   "use": "AI",
+   "mw": 20,
+   "mwNote": "Target after expansion. How much runs today is not published.",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2028.95,
+    "label": "20 MW by end of 2028"
+   },
+   "why": "Already running and being expanded. TELUS has narrowed its B.C. plan since May, when it described three sites and more than 150 MW by 2032.",
+   "src": [
+    "telk",
+    "teln",
+    "telw"
+   ]
+  },
+  {
+   "id": "m3",
+   "name": "M3, Mount Pleasant",
+   "owner": "Westbank",
+   "place": "Vancouver",
+   "prov": "BC",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "TELUS planned to open here at the end of 2026, then withdrew in November. Westbank says it has a new partner it has not named. Rezoning is undecided.",
+   "src": [
+    "telw",
+    "teln",
+    "ysp"
+   ]
+  },
+  {
+   "id": "georgia",
+   "name": "150 West Georgia",
+   "owner": "Westbank",
+   "place": "Vancouver",
+   "prov": "BC",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "TELUS planned this for 2029 and withdrew in November 2026. Westbank says it is continuing with a new partner it has not named.",
+   "src": [
+    "telw",
+    "teln",
+    "ysp"
+   ]
+  },
+  {
+   "id": "bell-k1",
+   "name": "Bell AI Fabric, Kamloops 1",
+   "owner": "Bell Canada",
+   "place": "Kamloops",
+   "prov": "BC",
+   "stage": "operating",
+   "use": "AI",
+   "mw": 7,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": "Groq.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Bell's first AI Fabric site, open since mid-2025.",
+   "src": [
+    "groq",
+    "ysp"
+   ]
+  },
+  {
+   "id": "bell-mer",
+   "name": "Bell AI Fabric, Merritt",
+   "owner": "Bell Canada",
+   "place": "Merritt",
+   "prov": "BC",
+   "stage": "operating",
+   "use": "AI",
+   "mw": 7,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": "BUZZ HPC, serving Cohere.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Launched in March 2026. BUZZ HPC runs the computers under a US$220M contract that serves Cohere.",
+   "src": [
+    "mer",
+    "ysp"
+   ]
+  },
+  {
+   "id": "bell-k3",
+   "name": "Bell AI Fabric, Kamloops 3",
+   "owner": "Bell Canada",
+   "place": "Kamloops",
+   "prov": "BC",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 26,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Announced in 2025 for 2027. No construction start was found.",
+   "src": [
+    "groq",
+    "ysp"
+   ]
+  },
+  {
+   "id": "bell-bc",
+   "name": "Bell AI Fabric, two more B.C. sites",
+   "owner": "Bell Canada",
+   "place": "Not named",
+   "prov": "BC",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 400,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Bell says these two are in advanced planning and total more than 400 MW. Locations have not been named.",
+   "src": [
+    "groq",
+    "ysp"
+   ]
+  },
+  {
+   "id": "bell-ross",
+   "name": "Bell AI Fabric, Rosser",
+   "owner": "Bell Canada",
+   "place": "Near Winnipeg",
+   "prov": "MB",
+   "stage": "construction",
+   "use": "AI",
+   "mw": 14,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "part",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Conversion of a closed pea protein plant. It is served by 5.5 MW today and approved for 14 MW.",
+   "src": [
+    "ross",
+    "ysp"
+   ]
+  },
+  {
+   "id": "algoma",
+   "name": "Algoma AI Data Centre",
+   "owner": "Red Jar and Algoma Steel",
+   "place": "Sault Ste. Marie",
+   "prov": "ON",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 400,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2029.9,
+    "label": "Late 2029"
+   },
+   "why": "Aims to open in late 2029. The city voted to pause new data centres while it writes rules.",
+   "src": [
+    "algoma",
+    "national"
+   ]
+  },
+  {
+   "id": "stack-1",
+   "name": "STACK Toronto, phase 1",
+   "owner": "STACK Infrastructure",
+   "place": "Scarborough",
+   "prov": "ON",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": 8,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Running since September 2023.",
+   "src": [
+    "stack1"
+   ]
+  },
+  {
+   "id": "stack-2",
+   "name": "STACK Toronto, expansion",
+   "owner": "STACK Infrastructure",
+   "place": "Scarborough",
+   "prov": "ON",
+   "stage": "proposed",
+   "use": "Colocation",
+   "mw": 48,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Two more buildings would take the campus to 56 MW. Toronto council asked for extra scrutiny in July 2026.",
+   "src": [
+    "stack2",
+    "stack1"
+   ]
+  },
+  {
+   "id": "northvault",
+   "name": "NorthVault AI campus",
+   "owner": "NorthVault AI",
+   "place": "Ontario",
+   "prov": "ON",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 43.75,
+   "mwNote": "Full build, including 4 MW reported available now",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2027.7,
+    "label": "Full build by Q3 2027"
+   },
+   "why": "Announced in June 2026, with 4 MW reported available now and the rest by the third quarter of 2027.",
+   "src": [
+    "north"
+   ]
+  },
+  {
+   "id": "prologis",
+   "name": "Prologis Meadowvale",
+   "owner": "Prologis",
+   "place": "Mississauga",
+   "prov": "ON",
+   "stage": "proposed",
+   "use": "Colocation",
+   "mw": 40,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Held up by Mississauga's one-year pause on data centres of 10 MW or more. Prologis has appealed.",
+   "src": [
+    "prol",
+    "prol2"
+   ]
+  },
+  {
+   "id": "compass",
+   "name": "Compass Toronto",
+   "owner": "Compass Datacenters",
+   "place": "Etobicoke",
+   "prov": "ON",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": 30,
+   "mwNote": "Computing load the first building was designed for",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "A converted logistics building bought in 2020.",
+   "src": [
+    "comp"
+   ]
+  },
+  {
+   "id": "55h",
+   "name": "55H Brampton",
+   "owner": "Grain Management",
+   "place": "Brampton",
+   "prov": "ON",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": 20,
+   "mwNote": "Full planned size. How much runs today is not published.",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Running, with capacity being added in phases.",
+   "src": [
+    "55h"
+   ]
+  },
+  {
+   "id": "burlington",
+   "name": "3110 South Service Road",
+   "owner": "Not named",
+   "place": "Burlington",
+   "prov": "ON",
+   "stage": "proposed",
+   "use": "Colocation",
+   "mw": 20,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "part",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Site plan approved with conditions. The owner has three years to meet them, and the operator has not been named.",
+   "src": [
+    "burl",
+    "ysp"
+   ]
+  },
+  {
+   "id": "buzz-eto",
+   "name": "BUZZ HPC Toronto airport site",
+   "owner": "HIVE Digital",
+   "place": "Etobicoke",
+   "prov": "ON",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 7.2,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Bought in September 2025 for an AI data centre.",
+   "src": [
+    "buzz72",
+    "ysp"
+   ]
+  },
+  {
+   "id": "steelport",
+   "name": "Steelport",
+   "owner": "Slate",
+   "place": "Hamilton",
+   "prov": "ON",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "The city refused to split the land in June 2026, and Slate has appealed. Slate now says the split is not tied to a data centre.",
+   "src": [
+    "steel",
+    "ysp"
+   ]
+  },
+  {
+   "id": "equinix-tor",
+   "name": "Equinix Toronto area",
+   "owner": "Equinix",
+   "place": "Toronto, Markham and Brampton",
+   "prov": "ON",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Several running sites that house networks and business servers. Equinix does not give a combined size.",
+   "src": [
+    "eqt",
+    "eqb"
+   ]
+  },
+  {
+   "id": "dlr-tor",
+   "name": "Digital Realty Toronto area",
+   "owner": "Digital Realty",
+   "place": "Toronto, Markham and Vaughan",
+   "prov": "ON",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Three running sites, including 151 Front Street, a main network hub.",
+   "src": [
+    "dlr"
+   ]
+  },
+  {
+   "id": "ovh",
+   "name": "OVHcloud Beauharnois",
+   "owner": "OVHcloud",
+   "place": "Beauharnois",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Cloud",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": "OVHcloud's own cloud.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Open since 2012 in a former aluminum smelter.",
+   "src": [
+    "ovh",
+    "ysp"
+   ]
+  },
+  {
+   "id": "van-qc",
+   "name": "Vantage Quebec City, buildings 1 to 3",
+   "owner": "Vantage Data Centers",
+   "place": "Quebec City",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": 54,
+   "mwNote": "86 MW campus less the 32 MW fourth building",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "part",
+   "fundingNote": "A $179M credit facility in 2024, including $103M from La Caisse.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Three running buildings. The fourth is listed separately.",
+   "src": [
+    "vantage",
+    "ysp"
+   ]
+  },
+  {
+   "id": "van-m1",
+   "name": "Vantage Montreal I",
+   "owner": "Vantage Data Centers",
+   "place": "Montreal",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": 11,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Running.",
+   "src": [
+    "vantage",
+    "gdc"
+   ]
+  },
+  {
+   "id": "van-m2",
+   "name": "Vantage Montreal II",
+   "owner": "Vantage Data Centers",
+   "place": "Montreal",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": null,
+   "mwNote": "50 MW planned; running size not confirmed",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Planned for 50 MW. How much runs today was not confirmed.",
+   "src": [
+    "vantage",
+    "gdc"
+   ]
+  },
+  {
+   "id": "van-m3",
+   "name": "Vantage Montreal III",
+   "owner": "Vantage Data Centers",
+   "place": "Montreal",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": 30,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "All phases were finished in December 2025.",
+   "src": [
+    "vqc6",
+    "vantage"
+   ]
+  },
+  {
+   "id": "cologix8",
+   "name": "Cologix MTL8",
+   "owner": "Cologix",
+   "place": "Montreal",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": 21,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "yes",
+   "fundingNote": "$240M in senior debt from La Caisse, March 2026.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Built for AI computing. A pension fund is the lender.",
+   "src": [
+    "cx8"
+   ]
+  },
+  {
+   "id": "cologix9",
+   "name": "Cologix MTL9",
+   "owner": "Cologix",
+   "place": "Drummondville",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": 25,
+   "mwNote": "Cologix's page gives both 25 MW and 6.1 MW",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Built for a single customer.",
+   "src": [
+    "cx9"
+   ]
+  },
+  {
+   "id": "mtl2",
+   "name": "eStruxture MTL-2",
+   "owner": "eStruxture",
+   "place": "Montreal",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": 30,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Open since 2019 in the former Montreal Gazette building.",
+   "src": [
+    "mtl2"
+   ]
+  },
+  {
+   "id": "compass-mtl",
+   "name": "Compass Montreal sites",
+   "owner": "Compass Datacenters",
+   "place": "Montreal area",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Two running sites. No size was found.",
+   "src": [
+    "gdc"
+   ]
+  },
+  {
+   "id": "gatineau",
+   "name": "Gatineau Data Hub",
+   "owner": "Gatineau Data Hub",
+   "place": "Gatineau",
+   "prov": "QC",
+   "stage": "proposed",
+   "use": "Colocation",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Stuck without power from Hydro-Québec in the latest report found, from June 2025.",
+   "src": [
+    "gat"
+   ]
+  },
+  {
+   "id": "keel-ai",
+   "name": "Keel Sherbrooke AI site",
+   "owner": "Keel (formerly Bitfarms)",
+   "place": "Sherbrooke",
+   "prov": "QC",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": null,
+   "mwNote": "96 MW, not counted here because it is already counted under the running mines",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "part",
+   "permits": "part",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Would reuse 96 MW from three bitcoin mines in the city. The city approved it in July 2026, and the province still has to.",
+   "src": [
+    "keel2",
+    "ysp"
+   ]
+  },
+  {
+   "id": "keel-sher",
+   "name": "Keel Sherbrooke mines",
+   "owner": "Keel (formerly Bitfarms)",
+   "place": "Sherbrooke",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Crypto",
+   "mw": 96,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Three bitcoin mines of 48, 30 and 18 MW. Keel plans to move their power to an AI site.",
+   "src": [
+    "keel2",
+    "keel"
+   ]
+  },
+  {
+   "id": "keel-baie",
+   "name": "Keel Baie-Comeau",
+   "owner": "Keel (formerly Bitfarms)",
+   "place": "Baie-Comeau",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Crypto",
+   "mw": 22,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "The city raised its contract to 30 MW in September 2026 and allowed AI use.",
+   "src": [
+    "keel3",
+    "ysp"
+   ]
+  },
+  {
+   "id": "keel-magog",
+   "name": "Keel Magog",
+   "owner": "Keel (formerly Bitfarms)",
+   "place": "Magog",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Crypto",
+   "mw": 10,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "A running bitcoin mine that Keel expects to wind down over time.",
+   "src": [
+    "keel",
+    "ysp"
+   ]
+  },
+  {
+   "id": "hive-lach",
+   "name": "HIVE Lachute",
+   "owner": "HIVE Digital",
+   "place": "Lachute",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Crypto",
+   "mw": 34.5,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "A running bitcoin mine. Its waste heat warms the factory next door.",
+   "src": [
+    "hive10k"
+   ]
+  },
+  {
+   "id": "sato",
+   "name": "SATO Joliette",
+   "owner": "SATO Technologies",
+   "place": "Joliette",
+   "prov": "QC",
+   "stage": "operating",
+   "use": "Crypto",
+   "mw": 20,
+   "mwNote": "Whole site",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": "Datum, for the AI portion.",
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Part bitcoin mine, part AI hosting since November 2026.",
+   "src": [
+    "sato",
+    "ysp"
+   ]
+  },
+  {
+   "id": "iren-pg",
+   "name": "IREN Prince George",
+   "owner": "IREN",
+   "place": "Prince George",
+   "prov": "BC",
+   "stage": "operating",
+   "use": "AI",
+   "mw": 50,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Converted from bitcoin mining to AI computing.",
+   "src": [
+    "irpg",
+    "ir10k"
+   ]
+  },
+  {
+   "id": "iren-mac",
+   "name": "IREN Mackenzie",
+   "owner": "IREN",
+   "place": "Mackenzie",
+   "prov": "BC",
+   "stage": "operating",
+   "use": "AI",
+   "mw": 80,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "part",
+   "fundingNote": "A US$2.4B financing in August 2026 supports the conversion.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Replacing bitcoin machines with AI chips. New liquid-cooled buildings started in November 2026.",
+   "src": [
+    "ir10k",
+    "ysp"
+   ]
+  },
+  {
+   "id": "iren-can",
+   "name": "IREN Canal Flats",
+   "owner": "IREN",
+   "place": "Canal Flats",
+   "prov": "BC",
+   "stage": "operating",
+   "use": "Crypto",
+   "mw": 30,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Bitcoin machines are being removed, with AI chips planned for 2027.",
+   "src": [
+    "ir10k",
+    "ysp"
+   ]
+  },
+  {
+   "id": "dmg",
+   "name": "DMG Christina Lake",
+   "owner": "DMG Blockchain",
+   "place": "Christina Lake",
+   "prov": "BC",
+   "stage": "operating",
+   "use": "Crypto",
+   "mw": 75,
+   "mwNote": "15 MW firm and 60 MW the utility can cut",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "A bitcoin mine with a non-binding letter of intent for 50 MW of AI hosting.",
+   "src": [
+    "dmg",
+    "ysp"
+   ]
+  },
+  {
+   "id": "equinix-wpg",
+   "name": "Equinix Winnipeg",
+   "owner": "Equinix",
+   "place": "Winnipeg",
+   "prov": "MB",
+   "stage": "operating",
+   "use": "Colocation",
+   "mw": 7.5,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Built in 2015 and bought from Bell in 2020.",
+   "src": [
+    "eqb",
+    "ysp"
+   ]
+  },
+  {
+   "id": "moosejaw",
+   "name": "Valley View",
+   "owner": "Carpere Valley",
+   "place": "Moose Jaw",
+   "prov": "SK",
+   "stage": "stopped",
+   "use": "AI",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "The province refused its power request in July 2026, and its application was later scrapped.",
+   "src": [
+    "moose",
+    "moose2"
+   ]
+  },
+  {
+   "id": "hive-nb",
+   "name": "HIVE New Brunswick",
+   "owner": "HIVE Digital",
+   "place": "New Brunswick",
+   "prov": "NB",
+   "stage": "operating",
+   "use": "Crypto",
+   "mw": 70,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "A running bitcoin mine, using 37 MW of its 70 MW.",
+   "src": [
+    "hive10k",
+    "ysp"
+   ]
+  },
+  {
+   "id": "crossriver",
+   "name": "Cross River",
+   "owner": "Cross River",
+   "place": "Saint John",
+   "prov": "NB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 50,
+   "mwNote": "Power it asked the province for",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "An early proposal that became public through information requests in October 2026.",
+   "src": [
+    "cross",
+    "ysp"
+   ]
+  },
+  {
+   "id": "genesee",
+   "name": "Genesee",
+   "owner": "Capital Power",
+   "place": "West of Edmonton",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 1500,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Beside an existing power station. It missed the first round of grid power, and Capital Power is still looking for a customer.",
+   "src": [
+    "gen",
+    "ysp"
+   ]
+  },
+  {
+   "id": "wildrose",
+   "name": "Wild Rose Power Hub",
+   "owner": "BHE Canada",
+   "place": "Langdon",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 1300,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "On the grid operator's list with no service date. The county hearing is still to come.",
+   "src": [
+    "wild",
+    "aeso",
+    "alberta"
+   ]
+  },
+  {
+   "id": "malachite",
+   "name": "Malachite One",
+   "owner": "Emerald Energy (Tourmaline)",
+   "place": "Near Edson",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 1000,
+   "mwNote": null,
+   "cost": 20,
+   "costNote": "$15B for the data centre and $5B for its power plant, from the provincial registry",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2028.5,
+    "label": "First phase in 2028"
+   },
+   "why": "Would sit beside a gas plant. It still needs land, water and power plant approvals.",
+   "src": [
+    "mal",
+    "alberta"
+   ]
+  },
+  {
+   "id": "travers",
+   "name": "Travers",
+   "owner": "Palliser Grid",
+   "place": "Vulcan County",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 1000,
+   "mwNote": "Computing load over several phases. Another tracker lists 2,000 MW of demand.",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "part",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Rezoned in June 2026. A court has agreed to review that decision.",
+   "src": [
+    "trav",
+    "ysp",
+    "cult"
+   ]
+  },
+  {
+   "id": "newell",
+   "name": "Newell",
+   "owner": "Not named",
+   "place": "Near Brooks",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "Not stated",
+   "mw": 1200,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "A grid request with no company named in the record found.",
+   "src": [
+    "cult"
+   ]
+  },
+  {
+   "id": "goldfinch",
+   "name": "Goldfinch Technology Park",
+   "owner": "Diode Ventures",
+   "place": "Wheatland County",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 950,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "part",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Rezoned in August 2026 by one vote.",
+   "src": [
+    "gold",
+    "alberta"
+   ]
+  },
+  {
+   "id": "resilion",
+   "name": "ResiliON",
+   "owner": "Nexilon",
+   "place": "Lac Ste. Anne County",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 800,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "An early plan with its own gas plant.",
+   "src": [
+    "res",
+    "aeso"
+   ]
+  },
+  {
+   "id": "hubone",
+   "name": "HubOne",
+   "owner": "Elemental and Hub1",
+   "place": "Wheatland County",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 750,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "A mixed AI and bitcoin proposal with its own gas plant.",
+   "src": [
+    "cult"
+   ]
+  },
+  {
+   "id": "rimbey",
+   "name": "Rimbey",
+   "owner": "Nexilon",
+   "place": "Rimbey",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 600,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Early plan. The grid operator lists the first 200 MW for 2029 and the last stage for 2031.",
+   "src": [
+    "rim",
+    "aeso",
+    "ysp"
+   ]
+  },
+  {
+   "id": "chestermere",
+   "name": "Beacon Chestermere",
+   "owner": "Beacon AI Centers",
+   "place": "Chestermere",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 400,
+   "mwNote": null,
+   "cost": 4,
+   "costNote": "From Alberta's project registry",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "One of several Beacon campuses in Alberta. The province lists it as proposed.",
+   "src": [
+    "cult",
+    "ches"
+   ]
+  },
+  {
+   "id": "foothills",
+   "name": "Beacon Foothills",
+   "owner": "Beacon AI Centers",
+   "place": "Foothills County",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 400,
+   "mwNote": null,
+   "cost": 4,
+   "costNote": "From Alberta's project registry",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "One of several Beacon campuses in Alberta. The province lists it as proposed.",
+   "src": [
+    "cult"
+   ]
+  },
+  {
+   "id": "harry",
+   "name": "Beacon Harry Smith",
+   "owner": "Beacon AI Centers",
+   "place": "Parkland County",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 400,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "One of several Beacon campuses in Alberta. The province lists it as proposed.",
+   "src": [
+    "cult"
+   ]
+  },
+  {
+   "id": "saunders",
+   "name": "Beacon Saunders Lake",
+   "owner": "Beacon AI Centers",
+   "place": "Leduc County",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 400,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "One of several Beacon campuses in Alberta. The province lists it as proposed.",
+   "src": [
+    "cult"
+   ]
+  },
+  {
+   "id": "mihta",
+   "name": "Mihta Askiy",
+   "owner": "Woodland Cree First Nation (majority)",
+   "place": "Peace River area",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 300,
+   "mwNote": "Data centre load. The gas plant would be 650 MW.",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Majority owned by a First Nation, on a former oil sands site. No federal assessment is needed.",
+   "src": [
+    "mih",
+    "ysp"
+   ]
+  },
+  {
+   "id": "tne",
+   "name": "TNE and Data District",
+   "owner": "TNE and Data District",
+   "place": "Olds, Calgary, Edmonton, Bonnyville",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 240,
+   "mwNote": null,
+   "cost": 1.26,
+   "costNote": "All four sites, from the provincial registry",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Four smaller sites under one plan, with Olds first.",
+   "src": [
+    "tne",
+    "alberta"
+   ]
+  },
+  {
+   "id": "stratgrid",
+   "name": "Project Wheatland",
+   "owner": "StratGrid",
+   "place": "Wheatland County",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 240,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Off-grid plan with its own gas plant and no approvals yet.",
+   "src": [
+    "strat",
+    "ysp"
+   ]
+  },
+  {
+   "id": "forge",
+   "name": "Northern Forge",
+   "owner": "Teton Digital",
+   "place": "South of Fox Creek",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 200,
+   "mwNote": null,
+   "cost": 0.5,
+   "costNote": "Developer's figure for the gas power project",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2028.5,
+    "label": "200 MW in 2028"
+   },
+   "why": "Would run on its own gas plant, starting with 30 MW in 2027.",
+   "src": [
+    "nf",
+    "bb"
+   ]
+  },
+  {
+   "id": "blackbear",
+   "name": "Black Bear",
+   "owner": "Teton Digital",
+   "place": "Swan Hills",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 200,
+   "mwNote": "Data load filed with the grid operator. The gas plant would be 466 MW.",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": {
+    "t": 2028.6,
+    "label": "Q3 2028, per the company"
+   },
+   "why": "The company says 2028, but the grid operator's list says 2029.",
+   "src": [
+    "bb",
+    "aeso",
+    "ysp"
+   ]
+  },
+  {
+   "id": "ampbase",
+   "name": "AmpBase Vulcan",
+   "owner": "AmpBase",
+   "place": "Vulcan County",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 75,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Zoning change at first reading in July 2026.",
+   "src": [
+    "amp"
+   ]
+  },
+  {
+   "id": "captus",
+   "name": "Captus",
+   "owner": "Captus Generation",
+   "place": "Pincher Creek",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 74.9,
+   "mwNote": "Grid request. The data centre size is undecided.",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "No customer, and no municipal application yet.",
+   "src": [
+    "cap",
+    "ysp"
+   ]
+  },
+  {
+   "id": "prairiesky",
+   "name": "Prairie Sky",
+   "owner": "Prairie Sky",
+   "place": "Strathmore",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 50,
+   "mwNote": "Full plan. The first phase is 2 MW.",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Sources disagree: one tracker reports a first 2 MW phase under way, while the province went back to listing it as proposed in November 2026.",
+   "src": [
+    "cult",
+    "dcintel"
+   ]
+  },
+  {
+   "id": "havenz",
+   "name": "Havenz Blindman",
+   "owner": "Havenz",
+   "place": "Red Deer County",
+   "prov": "AB",
+   "stage": "construction",
+   "use": "AI",
+   "mw": 10,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "part",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "First 10 MW of its own gas power is being built, with 30 MW planned next.",
+   "src": [
+    "hav",
+    "ysp"
+   ]
+  },
+  {
+   "id": "ktech",
+   "name": "K-Tech and Aurora",
+   "owner": "K-Tech Solutions and Aurora AZ",
+   "place": "Not named",
+   "prov": "AB",
+   "stage": "construction",
+   "use": "AI",
+   "mw": 5,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "unknown",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "A 5 MW trial. Larger figures are only a long-term plan.",
+   "src": [
+    "dcintel",
+    "alberta"
+   ]
+  },
+  {
+   "id": "bitrock",
+   "name": "BitRock Hanna",
+   "owner": "BitRock",
+   "place": "Hanna",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": 10,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "part",
+   "fundingNote": "Nocera signed a binding letter of intent to invest US$22M. A final agreement is still needed.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Early plan with its own gas power.",
+   "src": [
+    "bitr"
+   ]
+  },
+  {
+   "id": "crusoe",
+   "name": "Crusoe and Kalina energy parks",
+   "owner": "Crusoe and Kalina",
+   "place": "Red Deer and Brazeau counties",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "unknown",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Two sites remain, but both data centre grid requests were cancelled in August 2026.",
+   "src": [
+    "cru",
+    "ysp"
+   ]
+  },
+  {
+   "id": "clive",
+   "name": "Clive",
+   "owner": "Armada Nowlit",
+   "place": "Near Clive",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "A small modular site with a 19.8 MW gas generator. No approvals yet.",
+   "src": [
+    "cliv"
+   ]
+  },
+  {
+   "id": "walton",
+   "name": "Edmonton Energy and Technology Park",
+   "owner": "Walton Global",
+   "place": "Edmonton",
+   "prov": "AB",
+   "stage": "proposed",
+   "use": "AI",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "unknown",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "An application to allow data centres on about 253 hectares.",
+   "src": [
+    "walt"
+   ]
+  },
+  {
+   "id": "penhold",
+   "name": "Junction 42",
+   "owner": "Wave Infrastructure",
+   "place": "Near Penhold",
+   "prov": "AB",
+   "stage": "stopped",
+   "use": "AI",
+   "mw": null,
+   "mwNote": "Not published",
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "no",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "no",
+   "permits": "no",
+   "build": "no",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "Red Deer County council rejected it in December 2026 after residents objected.",
+   "src": [
+    "pen"
+   ]
+  },
+  {
+   "id": "hut-mh",
+   "name": "Hut 8 Medicine Hat",
+   "owner": "Hut 8",
+   "place": "Medicine Hat",
+   "prov": "AB",
+   "stage": "operating",
+   "use": "Crypto",
+   "mw": 67,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "A bitcoin mine running since 2018.",
+   "src": [
+    "hut"
+   ]
+  },
+  {
+   "id": "hut-dr",
+   "name": "Hut 8 Drumheller",
+   "owner": "Hut 8",
+   "place": "Drumheller",
+   "prov": "AB",
+   "stage": "operating",
+   "use": "Crypto",
+   "mw": 42,
+   "mwNote": null,
+   "cost": null,
+   "costNote": "Not found",
+   "funding": "unknown",
+   "fundingNote": "None found.",
+   "customer": null,
+   "power": "yes",
+   "permits": "yes",
+   "build": "yes",
+   "builder": null,
+   "was": null,
+   "now": null,
+   "why": "A bitcoin mine restarted in March 2026 after two years idle.",
+   "src": [
+    "hut"
    ]
   }
  ]

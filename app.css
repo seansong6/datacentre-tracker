@@ -18,16 +18,18 @@ nav { display:flex; gap:6px; } nav a { color:var(--ink2); font-weight:600; font-
 .lede { font-size:clamp(17px,1.7vw,20px); color:var(--ink2); max-width:54ch; margin:14px auto 0; line-height:1.5; }
 .site-footer { border-top:1px solid var(--hair); margin-top:80px; padding:24px 0 32px; font-size:14px; color:var(--muted); }
 #problem { margin-top:20px; color:var(--crit-ink); font-weight:600; }
-.stage { display:grid; grid-template-columns:130px 1fr 190px; gap:16px; align-items:center; padding:9px 0; }
+.stage { display:grid; grid-template-columns:130px 1fr 250px; gap:16px; align-items:center; padding:9px 0; }
 .stage b { font-weight:600; } .track { height:20px; } .fill { height:100%; min-width:3px; border-radius:0 4px 4px 0; background:var(--c); }
 .stage .val { font-variant-numeric:tabular-nums; } .stage .val span { color:var(--muted); font-size:14px; }
 #findings { margin:0; padding:0; list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:28px 40px; }
 #findings h3 { font-size:18px; margin-bottom:6px; } #findings p { color:var(--ink2); }
 .filters { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:center; margin-bottom:12px; font-size:14px; color:var(--ink2); }
-.chips { display:flex; flex-wrap:wrap; gap:8px; margin-right:auto; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; width:100%; }
+#find { font:inherit; color:inherit; width:190px; cursor:text; }
+.pill { display:block; margin:20px auto 0; min-height:42px; padding:8px 20px; border-radius:999px; border:1px solid #d6d6d6; background:#fff; font-weight:600; } .pill:hover { border-color:var(--ink); }
 .chips button { min-height:40px; padding:6px 16px; border:1px solid var(--hair); border-radius:999px; background:#fff; font-weight:600; }
 .chips button[aria-pressed=true] { background:var(--ink); color:#fff; border-color:var(--ink); }
-select { min-height:40px; padding:6px 10px; border:1px solid #d6d6d6; border-radius:var(--radius); background:#fff; margin-left:6px; }
+select,#find { min-height:40px; padding:6px 10px; border:1px solid #d6d6d6; border-radius:var(--radius); background:#fff; margin-left:6px; }
 .head,summary { display:grid; grid-template-columns:minmax(0,2.3fr) 125px 90px 80px 130px 16px; gap:24px; align-items:center; }
 .head { font-size:13px; font-weight:600; color:var(--muted); padding:14px 8px 8px; border-bottom:1px solid var(--hair); }
 details { border-bottom:1px solid var(--hair); }
