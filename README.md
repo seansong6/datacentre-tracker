@@ -14,7 +14,7 @@ Open http://localhost:8770.
 
 ## Update it
 
-Edit `data/projects.json`, then change `checked`. The totals, findings and chart are worked out from that file. Some statements in the findings are written by hand in `app.js`: the EverWind and Cambridge deals, why projects were stopped, and which project slipped most. Recheck those when the data changes.
+Edit `data/projects.json`, then change `checked`. If you change `app.js` or `app.css`, also change the `?v=` value in `index.html` so browsers don't use an old copy. The totals, findings and chart are worked out from that file. Some statements in the findings are written by hand in `app.js`: the EverWind and Cambridge deals, why projects were stopped, and which project slipped most. Recheck those when the data changes.
 
 - `mw` and `cost` (billions of Canadian dollars) stay `null` when no figure was found.
 - `was` and `now` are filled only when both dates were found. `t` is a decimal year used to place the dot, so "late 2027" is an approximate position.

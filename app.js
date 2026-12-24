@@ -17,7 +17,7 @@ const cap = s => s[0].toUpperCase() + s.slice(1);
 const FIRST = 25;
 let DATA, stage = 'all', showAll = false;
 
-fetch('data/projects.json').then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(d => { DATA = d; start(); })
+fetch('data/projects.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(d => { DATA = d; start(); })
   .catch(() => { $('problem').hidden = false; $('problem').textContent = "The project data didn't load. Open this page through a web server instead of as a file."; });
 
 function start() {
