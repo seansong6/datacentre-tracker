@@ -53,7 +53,7 @@ function start() {
   $('use').append(el('option', { value: '' }, 'All'), ...[...new Set(all.map(p => p.use))].sort().map(u => el('option', { value: u }, u)));
   $('prov').onchange = $('sort').onchange = $('use').onchange = $('find').oninput = () => { showAll = false; list(); };
   $('all').onclick = () => { showAll = true; list(); };
-  list(); chart(dated); power(all);
+  list(); chart(dated); power(all); map(all);
 }
 
 function list() {
@@ -69,7 +69,7 @@ function row(p) {
   const def = (t, d) => d ? [el('dt', {}, t), el('dd', {}, d)] : [];
   const check = (t, v) => el('li', {}, t, el('span', { class: v }, CHECK[v]));
   const dates = p.now ? (p.was && p.was.label !== p.now.label ? `${p.now.label}. First announced: ${p.was.label.toLowerCase().replace(/\bq(\d)/g, 'Q$1')}.` : p.now.label) : null;
-  return el('details', {},
+  return el('details', { id: 'p-' + p.id },
     el('summary', {}, el('span', { class: 'name' }, el('b', {}, p.name), el('span', {}, `${p.place}, ${p.prov}`)),
       el('span', { class: 'st' }, el('i', { class: 'dot', color: p.stage }), STAGES[p.stage]), el('span', { class: 'r mw' }, mw(p.mw)), el('span', { class: 'r co' }, money(p.cost)), el('span', { class: 'fi' }, FUND[p.funding]), el('span', { class: 'caret' })),
     el('div', { class: 'more' }, el('p', { class: 'why' }, p.why),
@@ -77,6 +77,44 @@ function row(p) {
       el('div', {}, el('dl', {}, ...def('Date', dates), ...def('What the cost covers', p.costNote), ...def('What the size measures', p.mwNote)),
         el('ul', { class: 'checks' }, check('Power secured', p.power), check('Permits in place', p.permits), check('Work on site', p.build))),
       el('p', { class: 'sources' }, ...p.src.map(s => el('a', { href: DATA.sources[s][1], target: '_blank', rel: 'noopener' }, DATA.sources[s][0])))));
+}
+
+// Every dot is a project: area follows MW, colour follows stage. Clicking one opens it in the list.
+async function map(all) {
+  const M = await fetch('data/map.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  if (!M) return $('map').hidden = true;
+  const svg = (tag, attrs) => { const n = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const k in attrs) n.setAttribute(k, attrs[k]); return n; };
+  const small = innerWidth < 760, scale = small ? 1.5 : 1, order = Object.keys(STAGES);
+  const pts = all.filter(p => M.dots[p.id]).map(p => ({ p, x: M.dots[p.id][0], y: M.dots[p.id][1], ax: M.dots[p.id][0], ay: M.dots[p.id][1], r: (p.mw == null ? 3.5 : Math.max(3.5, Math.sqrt(p.mw) * .38)) * scale }));
+  // Nudge dots that share a place apart, while a pull towards the true spot keeps them close to it.
+  for (let step = 0; step < 160; step++) {
+    for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+      const a = pts[i], b = pts[j], gap = (a.r + b.r) * .5; let dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy);
+      if (d >= gap) continue;
+      if (d < .01) { dx = Math.cos(i * 2.4 + j); dy = Math.sin(i * 2.4 + j); d = 1; }
+      const push = (gap - Math.min(d, gap)) / 2 / d * .5; a.x -= dx * push; a.y -= dy * push; b.x += dx * push; b.y += dy * push;
+    }
+    for (const q of pts) { q.x += (q.ax - q.x) * .12; q.y += (q.ay - q.y) * .12; }
+  }
+  $('map').dataset.moved = Math.max(...pts.map(q => Math.hypot(q.x - q.ax, q.y - q.ay))).toFixed(1);
+  const S = svg('svg', { viewBox: `0 96 ${M.width} ${M.height - 90}`, role: 'img', 'aria-label': `Map of Canada with ${pts.length} data centre projects. Most sit in Alberta, southern Ontario and southern Quebec. The project list below has the same information.` });
+  for (const d of Object.values(M.provinces)) S.append(svg('path', { d, class: 'land' }));
+  pts.sort((a, b) => b.r - a.r).forEach(({ p, x, y, r }) => {
+    const c = svg('circle', { cx: x.toFixed(1), cy: y.toFixed(1), r: r.toFixed(1), class: p.mw == null ? 'spot unsized' : 'spot' }); c.style.setProperty('--c', `var(--${p.stage})`);
+    c.onmousemove = e => { const t = $('tip'); t.replaceChildren(el('b', {}, p.name), el('div', {}, `${STAGES[p.stage]}, ${p.mw == null ? 'size not published' : mw(p.mw)}`), el('div', {}, `${p.place}, ${p.prov}`)); t.hidden = false; t.style.left = Math.min(e.clientX + 14, innerWidth - t.offsetWidth - 10) + 'px'; t.style.top = e.clientY + 16 + 'px'; };
+    c.onmouseleave = () => $('tip').hidden = true;
+    c.onclick = () => { $('tip').hidden = true; reveal(p.id); };
+    S.append(c);
+  });
+  $('map').prepend(S);
+  $('legend').append(...order.map(s => el('span', {}, el('i', { class: 'dot', color: s }), STAGES[s])), el('span', {}, el('i', { class: 'dot hollow' }), 'Size not published'));
+  $('map-note').textContent = `Bigger dots mean more power. Dots are placed by town and moved apart where they overlap. ${all.length - pts.length} projects with no known location are left out.`;
+}
+
+function reveal(id) {
+  stage = 'all'; showAll = true; for (const f of ['prov', 'use', 'find']) $(f).value = '';
+  [...$('chips').children].forEach((c, i) => c.setAttribute('aria-pressed', i === 0));
+  list(); const d = $('p-' + id); d.open = true; d.scrollIntoView({ block: 'center' }); d.querySelector('summary').focus({ preventScroll: true });
 }
 
 function chart(rows) {

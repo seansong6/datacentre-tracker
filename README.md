@@ -19,6 +19,7 @@ Edit `data/projects.json`, then change `checked`. If you change `app.js` or `app
 - `mw` and `cost` (billions of Canadian dollars) stay `null` when no figure was found.
 - `was` and `now` are filled only when both dates were found. `t` is a decimal year used to place the dot, so "late 2027" is an approximate position.
 - `supply` is how a site gets its electricity. The `power` block holds city prices, grid mixes and the assumptions behind the megawatt section.
+- `data/map.json` holds the map outline (Natural Earth, public domain) and a dot position for each project `id`. New projects need one to show on the map.
 - `funding`, `power`, `permits` and `build` are `yes`, `part`, `no` or `unknown`.
 
 ## Limits

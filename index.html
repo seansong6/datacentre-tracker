@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="tokens.css?v=364b4cf3">
-<link rel="stylesheet" href="app.css?v=364b4cf3">
+<link rel="stylesheet" href="tokens.css?v=e8e746b8">
+<link rel="stylesheet" href="app.css?v=e8e746b8">
 </head>
 <body>
 <header class="site-header"><div class="wrap bar">
@@ -21,6 +21,9 @@
     <h1>Which Canadian data centres are really getting built?</h1>
     <p class="lede" id="lede">Who is paying, what has been approved, and which dates have moved.</p>
   </header>
+  <figure id="map">
+    <figcaption><div id="legend"></div><p class="quiet" id="map-note"></p></figcaption>
+  </figure>
   <p id="problem" role="alert" hidden></p>
   <section aria-labelledby="h-stage">
     <h2 id="h-stage">Planned power by stage</h2>
@@ -81,12 +84,12 @@
       <li><b>Many sizes are missing.</b> Microsoft, Amazon, Google and others don't publish them, so the totals count only projects that do.</li>
       <li><b>Costs aren't added up</b> because some cover a building and others include power plants or computers. All are in Canadian dollars as reported.</li>
       <li><b>Financing not found doesn't mean there is none.</b> Private companies often don't publish it.</li>
-      <li><b>Some facts come from other trackers and trade press</b> where no company or government document was found. Links are under each project. York Street Power's <a href="https://www.yorkstreetpower.com/">Canadian project index</a> was the starting point for many of them.</li>
+      <li><b>Some facts come from other trackers and trade press</b> where no company or government document was found. Links are under each project. York Street Power's <a href="https://www.yorkstreetpower.com/">Canadian project index</a> was the starting point for many of them. The map outline is from Natural Earth.</li>
     </ul>
     <p class="quiet">Checked <span id="checked"></span>. <a href="data/projects.json">Download the data</a>.</p>
   </section>
 </main>
 <footer class="site-footer"><div class="wrap">Built by Sean Song as an independent project from public sources. Not investment advice.</div></footer>
 <div id="tip" role="tooltip" hidden></div>
-<script src="app.js?v=364b4cf3"></script>
+<script src="app.js?v=e8e746b8"></script>
 </body></html>

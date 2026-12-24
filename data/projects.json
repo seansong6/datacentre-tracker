@@ -2758,7 +2758,7 @@
    "id": "hive-nb",
    "name": "HIVE New Brunswick",
    "owner": "HIVE Digital",
-   "place": "New Brunswick",
+   "place": "Grand Falls",
    "prov": "NB",
    "stage": "operating",
    "use": "Crypto",
@@ -2778,7 +2778,8 @@
    "why": "A running bitcoin mine, using 37 MW of its 70 MW.",
    "src": [
     "hive10k",
-    "ysp"
+    "ysp",
+    "hive"
    ],
    "supply": "Grid"
   },
